@@ -1,0 +1,30 @@
+---
+title: "SpawnItemTrigger"
+category: "Tiles.Triggers.SpawnItemTrigger"
+source: "EditorHelp_default.xml (Tiles.Triggers.SpawnItemTrigger)"
+---
+
+# SpawnItemTrigger
+
+*Help category:* `Tiles.Triggers.SpawnItemTrigger`
+
+SpawnItemTrigger:
+Spawns an item when activated.	  
+
+Basic Trigger Properties:
+- Activate On Startup: Controls if the trigger should be activated on startup. Default false.
+- Activate Triggers: Activate selected triggers after this trigger has been activated.
+- Script Method: Name of the script method to run when this trigger is activated.
+- Trigger Enabled: If the trigger is enabled.
+
+Script Method: "MyMethod"
+public void MyMethod(CreateTriggerArgs args) { }
+- args.Caller: The calling SpawnItemTrigger of type IObjectTrigger.
+- args.Sender: The activating trigger of type IObjectTrigger. Can be null.
+- args.CreatedObject: The created object of type IObjectWeaponItem. IObjectWeaponItem createdItem = (IObjectWeaponItem)args.CreatedObject;
+- args.Handled: Flag indicating if code has handled the event completely and if any chained events should be stopped.
+
+![SpawnItemTrigger](../../../assets/images/SpawnItemTrigger.png)
+
+---
+*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Triggers.SpawnItemTrigger"` (text="SpawnItemTrigger"). Content extracted verbatim; formatting adapted to Markdown.*
