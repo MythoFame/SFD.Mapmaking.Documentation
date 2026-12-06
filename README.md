@@ -120,7 +120,7 @@ Path mirrors the in-game help `category` (dots → folders). Example: `General.M
 - `mkdocs.yml` — stock `mkdocs` theme, no extra dependencies or plugins.
 - `docs/index.md` is the site landing page; `README.md` stays the GitHub landing page.
 - File names are cleaned for URLs (`World-Start-Commands.md`, `Thumbnail.md`); the original in-game `category` is always kept in frontmatter and in the page body.
-- `just serve` previews locally, `just build` runs the strict build, `just verify` checks image links.
+- `just serve` previews locally, `just build` runs the strict build.
 - No deploy workflow is configured right now (the Pages artifact workflow was removed after it kept failing). When you want publishing back, re-add a workflow and enable repo Settings → Pages → Source: **GitHub Actions**.
 
 ## Extraction

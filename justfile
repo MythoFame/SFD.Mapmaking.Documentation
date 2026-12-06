@@ -12,7 +12,3 @@ build:
 # remove built output
 clean:
     rm -rf site
-
-# check every image link in docs/ resolves to a file
-verify:
-    python3 scripts/verify.py
