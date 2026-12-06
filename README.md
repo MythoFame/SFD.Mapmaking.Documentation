@@ -115,13 +115,13 @@ Path mirrors the in-game help `category` (dots → folders). Example: `General.M
 - `docs/assets/images/` — 81 PNGs, only what the help uses: 16 files from `Content/Data/Misc/HelpImages/` referenced by `<Picture>` plus every referenced tile/editor icon (e.g. `DistanceJoint2X.png` ← `Content/Data/Images/Editor/Joints/DistanceJoint2X.png`, `PortalD.png` ← `Content/Data/Images/Tiles/Solid/Active/PortalD.png`).
 - Markdown image links are relative (e.g. `![DistanceJoint2X](../../assets/images/DistanceJoint2X.png)`).
 
-## Docs site (MkDocs Material)
+## Docs site (plain MkDocs)
 
-- `mkdocs.yml` — default Material setup with light/dark palette toggle (`prefers-color-scheme`), `docs/` as `docs_dir`.
+- `mkdocs.yml` — stock `mkdocs` theme, no extra dependencies or plugins.
 - `docs/index.md` is the site landing page; `README.md` stays the GitHub landing page.
 - File names are cleaned for URLs (`World-Start-Commands.md`, `Thumbnail.md`); the original in-game `category` is always kept in frontmatter and in the page body.
 - `just serve` previews locally, `just build` runs the strict build, `just verify` checks image links.
-- `.github/workflows/deploy-docs.yml` builds on every push/PR and deploys to GitHub Pages (artifact) only from `master`. Enable it under repo Settings → Pages → Source: **GitHub Actions**.
+- No deploy workflow is configured right now (the Pages artifact workflow was removed after it kept failing). When you want publishing back, re-add a workflow and enable repo Settings → Pages → Source: **GitHub Actions**.
 
 ## Extraction
 

@@ -5,28 +5,7 @@ repo_name: GitHub
 docs_dir: docs
 
 theme:
-  name: material
-  palette:
-    - media: "(prefers-color-scheme: light)"
-      scheme: default
-      primary: indigo
-      accent: indigo
-      toggle:
-        icon: material/brightness-7
-        name: Switch to dark mode
-    - media: "(prefers-color-scheme: dark)"
-      scheme: slate
-      primary: indigo
-      accent: indigo
-      toggle:
-        icon: material/brightness-4
-        name: Switch to light mode
-  features:
-    - navigation.tracking
-    - navigation.sections
-    - navigation.expand
-    - search.suggest
-    - search.highlight
+  name: mkdocs
 
 markdown_extensions:
   - admonition
