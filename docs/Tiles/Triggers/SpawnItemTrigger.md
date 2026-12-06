@@ -1,7 +1,6 @@
 ---
 title: "SpawnItemTrigger"
 category: "Tiles.Triggers.SpawnItemTrigger"
-source: "EditorHelp_default.xml (Tiles.Triggers.SpawnItemTrigger)"
 ---
 
 # SpawnItemTrigger
@@ -26,5 +25,3 @@ public void MyMethod(CreateTriggerArgs args) { }
 
 ![SpawnItemTrigger](../../assets/images/SpawnItemTrigger.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Triggers.SpawnItemTrigger"` (text="SpawnItemTrigger"). Content extracted verbatim; formatting adapted to Markdown.*

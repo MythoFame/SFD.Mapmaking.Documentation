@@ -1,7 +1,6 @@
 ---
 title: "Far Background Tiles"
 category: "Tiles.FarBackgroundTiles"
-source: "EditorHelp_default.xml (Tiles.FarBackgroundTiles)"
 ---
 
 # Far Background Tiles
@@ -17,5 +16,3 @@ Selecting a far background layer will show the following properties for that lay
 
 Note: You can only see a preview if you lock ALL far background layers. After doing so you can see how the far background moves (depending on the background distance) when you move and zoom with the camera in the editor.
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.FarBackgroundTiles"` (text="Far Background Tiles"). Content extracted verbatim; formatting adapted to Markdown.*

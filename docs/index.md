@@ -1,12 +1,21 @@
-# SFD Mapmaking Documentation
+---
+title: "Superfighters Deluxe Map Editor"
+category: "General"
+---
 
-In-game map editor Help from **Superfighters Deluxe**, extracted into Markdown.
+# Superfighters Deluxe Map Editor
 
-Start with [Superfighters Deluxe Map Editor](General.md), then browse by section:
+*Help category:* `General`
 
-- **General** — editor basics, controls, map setup, layers, scripting, path grid, thumbnail, limits.
-- **Tiles** — tile types, coloring, markers and joints, triggers, and per-tile reference pages.
+Welcome to the Superfighters Deluxe Map Editor!
 
-Images live alongside the pages under `assets/images/` and are referenced with relative links, so they work both on GitHub and in the built site.
+Getting Started:
 
-*Source: `Content/Data/Misc/Language/EditorHelp_default.xml` in the game files. Text kept verbatim; only headers and image syntax were adapted to Markdown. See the repo `README.md` for extraction details.*
+- Placing tiles and objects is simple, simply drag the tile you want into the world from the list on the right.
+- Place some 'SpawnPlayer' markers where you want players to spawn.
+
+![Editor.png](assets/images/Editor.png)
+
+- After you have placed your first tiles you can test your map by selecting "Test Map" (F5).
+- Creating a map takes a bit of practice. See other maps for inspiration.
+

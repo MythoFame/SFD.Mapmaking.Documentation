@@ -1,7 +1,6 @@
 ---
 title: "BgText"
 category: "Tiles.Markers.BgText"
-source: "EditorHelp_default.xml (Tiles.Markers.BgText)"
 ---
 
 # BgText
@@ -18,5 +17,3 @@ Properties:
 
 ![BgText2X](../../assets/images/BgText2X.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Markers.BgText"` (text="BgText"). Content extracted verbatim; formatting adapted to Markdown.*

@@ -1,7 +1,6 @@
 ---
 title: "RandomTrigger"
 category: "Tiles.Triggers.RandomTrigger"
-source: "EditorHelp_default.xml (Tiles.Triggers.RandomTrigger)"
 ---
 
 # RandomTrigger
@@ -28,5 +27,3 @@ public void MyMethod(TriggerArgs args) { }
 
 ![RandomTrigger2X](../../assets/images/RandomTrigger2X.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Triggers.RandomTrigger"` (text="RandomTrigger"). Content extracted verbatim; formatting adapted to Markdown.*

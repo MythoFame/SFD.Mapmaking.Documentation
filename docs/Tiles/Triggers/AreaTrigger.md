@@ -1,7 +1,6 @@
 ---
 title: "AreaTrigger"
 category: "Tiles.Triggers.AreaTrigger"
-source: "EditorHelp_default.xml (Tiles.Triggers.AreaTrigger)"
 ---
 
 # AreaTrigger
@@ -29,5 +28,3 @@ public void MyMethod(TriggerArgs args) { }
 
 ![AreaTrigger2X](../../assets/images/AreaTrigger2X.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Triggers.AreaTrigger"` (text="AreaTrigger"). Content extracted verbatim; formatting adapted to Markdown.*

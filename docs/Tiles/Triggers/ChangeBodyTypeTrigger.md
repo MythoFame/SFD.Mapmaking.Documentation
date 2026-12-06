@@ -1,7 +1,6 @@
 ---
 title: "ChangeBodyTypeTrigger"
 category: "Tiles.Triggers.ChangeBodyTypeTrigger"
-source: "EditorHelp_default.xml (Tiles.Triggers.ChangeBodyTypeTrigger)"
 ---
 
 # ChangeBodyTypeTrigger
@@ -25,5 +24,3 @@ public void MyMethod(TriggerArgs args) { }
 
 ![ChangeBodyTypeTrigger2X](../../assets/images/ChangeBodyTypeTrigger2X.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Triggers.ChangeBodyTypeTrigger"` (text="ChangeBodyTypeTrigger"). Content extracted verbatim; formatting adapted to Markdown.*

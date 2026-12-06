@@ -1,7 +1,6 @@
 ---
 title: "SoundArea"
 category: "Tiles.Markers.SoundArea"
-source: "EditorHelp_default.xml (Tiles.Markers.SoundArea)"
 ---
 
 # SoundArea
@@ -23,5 +22,3 @@ Note: Volume Intensity is multiplied with the Ambient Sound setting. So users ca
 
 ![SoundArea2X](../../assets/images/SoundArea2X.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Markers.SoundArea"` (text="SoundArea"). Content extracted verbatim; formatting adapted to Markdown.*

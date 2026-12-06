@@ -1,7 +1,6 @@
 ---
 title: "SpawnWeaponAreaCeiling"
 category: "Tiles.Markers.SpawnWeaponAreaCeiling"
-source: "EditorHelp_default.xml (Tiles.Markers.SpawnWeaponAreaCeiling)"
 ---
 
 # SpawnWeaponAreaCeiling
@@ -16,5 +15,3 @@ Note: The SpawnWeaponAreaCeiling can be dynamic and welded to other dynamic obje
 
 ![SpawnWeaponAreaCeiling](../../assets/images/SpawnWeaponAreaCeiling.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Markers.SpawnWeaponAreaCeiling"` (text="SpawnWeaponAreaCeiling"). Content extracted verbatim; formatting adapted to Markdown.*

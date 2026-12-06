@@ -1,7 +1,6 @@
 ---
 title: "TargetObjectJoint"
 category: "Tiles.Markers.TargetObjectJoint"
-source: "EditorHelp_default.xml (Tiles.Markers.TargetObjectJoint)"
 ---
 
 # TargetObjectJoint
@@ -17,5 +16,3 @@ Note: This joint is used together by other joints: ObjectDistanceJoint, PulleyJo
 
 ![TargetObjectJoint2X](../../assets/images/TargetObjectJoint2X.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Markers.TargetObjectJoint"` (text="TargetObjectJoint"). Content extracted verbatim; formatting adapted to Markdown.*

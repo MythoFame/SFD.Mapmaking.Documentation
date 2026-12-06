@@ -1,7 +1,6 @@
 ---
 title: "PopupMessageTrigger"
 category: "Tiles.Triggers.PopupMessageTrigger"
-source: "EditorHelp_default.xml (Tiles.Triggers.PopupMessageTrigger)"
 ---
 
 # PopupMessageTrigger
@@ -25,5 +24,3 @@ public void MyMethod(TriggerArgs args) { }
 
 ![PopupMessageTrigger2X](../../assets/images/PopupMessageTrigger2X.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Triggers.PopupMessageTrigger"` (text="PopupMessageTrigger"). Content extracted verbatim; formatting adapted to Markdown.*

@@ -1,7 +1,6 @@
 ---
 title: "PlayerCommandClearTrigger"
 category: "Tiles.Triggers.PlayerCommandClearTrigger"
-source: "EditorHelp_default.xml (Tiles.Triggers.PlayerCommandClearTrigger)"
 ---
 
 # PlayerCommandClearTrigger
@@ -29,5 +28,3 @@ public void MyMethod(TriggerArgs args) { }
 
 ![PlayerProfileInfo](../../assets/images/PlayerProfileInfo.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Triggers.PlayerCommandClearTrigger"` (text="PlayerCommandClearTrigger"). Content extracted verbatim; formatting adapted to Markdown.*

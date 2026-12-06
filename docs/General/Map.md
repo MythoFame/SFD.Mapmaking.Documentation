@@ -1,7 +1,6 @@
 ---
 title: "Map"
 category: "General.Map"
-source: "EditorHelp_default.xml (General.Map)"
 ---
 
 # Map
@@ -17,5 +16,3 @@ The Map:
 Note: The properties for the map will only show when you have no tile or layer selected.
 Note: When saving your map you should consider using a similar file name to the display name in the map properties.
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="General.Map"` (text="Map"). Content extracted verbatim; formatting adapted to Markdown.*

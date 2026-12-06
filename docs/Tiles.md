@@ -1,7 +1,6 @@
 ---
 title: "Tiles"
 category: "Tiles"
-source: "EditorHelp_default.xml (Tiles)"
 ---
 
 # Tiles
@@ -20,5 +19,3 @@ Note: A box with a question mark will be visible if there exist extra informatio
 
 ![TileInformation.png](assets/images/TileInformation.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles"` (text="Tiles"). Content extracted verbatim; formatting adapted to Markdown.*

@@ -1,7 +1,6 @@
 ---
 title: "CheckAliveTrigger"
 category: "Tiles.Triggers.CheckAliveTrigger"
-source: "EditorHelp_default.xml (Tiles.Triggers.CheckAliveTrigger)"
 ---
 
 # CheckAliveTrigger
@@ -31,5 +30,3 @@ public void MyMethod(TriggerArgs args) { }
 
 ![CheckAliveTrigger2X](../../assets/images/CheckAliveTrigger2X.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Triggers.CheckAliveTrigger"` (text="CheckAliveTrigger"). Content extracted verbatim; formatting adapted to Markdown.*

@@ -1,7 +1,6 @@
 ---
 title: "SetFrameTrigger"
 category: "Tiles.Triggers.SetFrameTrigger"
-source: "EditorHelp_default.xml (Tiles.Triggers.SetFrameTrigger)"
 ---
 
 # SetFrameTrigger
@@ -25,5 +24,3 @@ public void MyMethod(TriggerArgs args) { }
 
 ![SetFrameTrigger2X](../../assets/images/SetFrameTrigger2X.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Triggers.SetFrameTrigger"` (text="SetFrameTrigger"). Content extracted verbatim; formatting adapted to Markdown.*

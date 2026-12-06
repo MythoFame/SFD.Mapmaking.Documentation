@@ -1,7 +1,6 @@
 ---
 title: "EditorTestButton00 (ButtonTrigger)"
 category: "Tiles.Triggers.EditorTestButton00"
-source: "EditorHelp_default.xml (Tiles.Triggers.EditorTestButton00)"
 ---
 
 # EditorTestButton00 (ButtonTrigger)
@@ -30,5 +29,3 @@ public void MyMethod(TriggerArgs args) { }
 
 ![Button00](../../assets/images/Button00.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Triggers.EditorTestButton00"` (text="EditorTestButton00 (ButtonTrigger)"). Content extracted verbatim; formatting adapted to Markdown.*

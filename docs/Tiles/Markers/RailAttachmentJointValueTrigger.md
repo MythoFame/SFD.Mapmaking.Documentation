@@ -1,7 +1,6 @@
 ---
 title: "RailAttachmentJointValueTrigger"
 category: "Tiles.Markers.RailAttachmentJointValueTrigger"
-source: "EditorHelp_default.xml (Tiles.Markers.RailAttachmentJointValueTrigger)"
 ---
 
 # RailAttachmentJointValueTrigger
@@ -15,5 +14,3 @@ Properties:
 
 ![RailAttachmentJointValueTrigger2X](../../assets/images/RailAttachmentJointValueTrigger2X.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Markers.RailAttachmentJointValueTrigger"` (text="RailAttachmentJointValueTrigger"). Content extracted verbatim; formatting adapted to Markdown.*

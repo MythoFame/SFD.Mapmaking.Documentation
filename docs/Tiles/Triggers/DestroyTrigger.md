@@ -1,7 +1,6 @@
 ---
 title: "DestroyTrigger"
 category: "Tiles.Triggers.DestroyTrigger"
-source: "EditorHelp_default.xml (Tiles.Triggers.DestroyTrigger)"
 ---
 
 # DestroyTrigger
@@ -25,5 +24,3 @@ public void MyMethod(TriggerArgs args) { }
 
 ![DestroyTrigger2X](../../assets/images/DestroyTrigger2X.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Triggers.DestroyTrigger"` (text="DestroyTrigger"). Content extracted verbatim; formatting adapted to Markdown.*

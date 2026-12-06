@@ -1,7 +1,6 @@
 ---
 title: "OnDestroyedTrigger"
 category: "Tiles.Triggers.OnDestroyedTrigger"
-source: "EditorHelp_default.xml (Tiles.Triggers.OnDestroyedTrigger)"
 ---
 
 # OnDestroyedTrigger
@@ -25,5 +24,3 @@ public void MyMethod(TriggerArgs args) { }
 
 ![OnDestroyedTrigger2X](../../assets/images/OnDestroyedTrigger2X.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Triggers.OnDestroyedTrigger"` (text="OnDestroyedTrigger"). Content extracted verbatim; formatting adapted to Markdown.*

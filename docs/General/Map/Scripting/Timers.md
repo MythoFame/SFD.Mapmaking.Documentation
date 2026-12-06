@@ -1,7 +1,6 @@
 ---
 title: "Scripting Timers"
 category: "General.Map.Scripting.Timers"
-source: "EditorHelp_default.xml (General.Map.Scripting.Timers)"
 ---
 
 # Scripting Timers
@@ -22,5 +21,3 @@ public void SomeFunction() {
     // ...
 }
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="General.Map.Scripting.Timers"` (text="Scripting Timers"). Content extracted verbatim; formatting adapted to Markdown.*

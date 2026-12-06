@@ -1,7 +1,6 @@
 ---
 title: "SpawnWeapon"
 category: "Tiles.Markers.SpawnWeapon"
-source: "EditorHelp_default.xml (Tiles.Markers.SpawnWeapon)"
 ---
 
 # SpawnWeapon
@@ -16,5 +15,3 @@ Note: It's recommended to use SpawnWeaponAreas to get dynamic weapon spawns in t
 
 ![SpawnWeapon](../../assets/images/SpawnWeapon.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Markers.SpawnWeapon"` (text="SpawnWeapon"). Content extracted verbatim; formatting adapted to Markdown.*

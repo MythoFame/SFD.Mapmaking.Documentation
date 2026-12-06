@@ -1,7 +1,6 @@
 ---
 title: "PathNode"
 category: "General.Map.PathGrid.PathNode"
-source: "EditorHelp_default.xml (General.Map.PathGrid.PathNode)"
 ---
 
 # PathNode
@@ -23,5 +22,3 @@ Parameters:
 
 ![PathNode2X](../../../assets/images/PathNode2X.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="General.Map.PathGrid.PathNode"` (text="PathNode"). Content extracted verbatim; formatting adapted to Markdown.*

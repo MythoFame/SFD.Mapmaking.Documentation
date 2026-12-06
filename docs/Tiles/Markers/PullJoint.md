@@ -1,7 +1,6 @@
 ---
 title: "PullJoint"
 category: "Tiles.Markers.PullJoint"
-source: "EditorHelp_default.xml (Tiles.Markers.PullJoint)"
 ---
 
 # PullJoint
@@ -23,5 +22,3 @@ Note: You may need to experiment with the forces to get the result you want as d
 
 ![Tiles.Markers.PullJoint.png](../../assets/images/Tiles.Markers.PullJoint.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Markers.PullJoint"` (text="PullJoint"). Content extracted verbatim; formatting adapted to Markdown.*

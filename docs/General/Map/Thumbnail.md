@@ -1,7 +1,6 @@
 ---
 title: "Map Thumbnail"
 category: "General.Map.Thumbail"
-source: "EditorHelp_default.xml (General.Map.Thumbail)"
 ---
 
 # Map Thumbnail
@@ -32,5 +31,3 @@ You can create your own thumbnail image or use the built in tools to create one 
 
 7: Go back to edit your map and edit the thumbnail property for your map and select your new thumbnail. Done!
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="General.Map.Thumbail"` (text="Map Thumbnail"). Content extracted verbatim; formatting adapted to Markdown.*

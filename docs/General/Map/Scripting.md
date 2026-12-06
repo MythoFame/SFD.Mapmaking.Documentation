@@ -1,7 +1,6 @@
 ---
 title: "Scripting"
 category: "General.Map.Scripting"
-source: "EditorHelp_default.xml (General.Map.Scripting)"
 ---
 
 # Scripting
@@ -57,5 +56,3 @@ Warning: Scripts that get stuck in an infinite loop will end the map within a fe
 
 Known limitations: Scripts that cause StackOverflowExceptions will terminate SFD completely as these kind of exceptions can't be handled.
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="General.Map.Scripting"` (text="Scripting"). Content extracted verbatim; formatting adapted to Markdown.*

@@ -1,7 +1,6 @@
 ---
 title: "DisableTrigger"
 category: "Tiles.Triggers.DisableTrigger"
-source: "EditorHelp_default.xml (Tiles.Triggers.DisableTrigger)"
 ---
 
 # DisableTrigger
@@ -25,5 +24,3 @@ public void MyMethod(TriggerArgs args) { }
 
 ![DisableTrigger2X](../../assets/images/DisableTrigger2X.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Triggers.DisableTrigger"` (text="DisableTrigger"). Content extracted verbatim; formatting adapted to Markdown.*

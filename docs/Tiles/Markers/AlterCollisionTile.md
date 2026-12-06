@@ -1,7 +1,6 @@
 ---
 title: "AlterCollisionTile"
 category: "Tiles.Markers.AlterCollisionTile"
-source: "EditorHelp_default.xml (Tiles.Markers.AlterCollisionTile)"
 ---
 
 # AlterCollisionTile
@@ -31,5 +30,3 @@ You can't chain multiple AlterCollisonTiles. Instead only use 1 AlterCollisionTi
 
 ![AlterCollisionTile2X](../../assets/images/AlterCollisionTile2X.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Markers.AlterCollisionTile"` (text="AlterCollisionTile"). Content extracted verbatim; formatting adapted to Markdown.*

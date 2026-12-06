@@ -1,7 +1,6 @@
 ---
 title: "RevoluteJointValueTrigger"
 category: "Tiles.Markers.RevoluteJointValueTrigger"
-source: "EditorHelp_default.xml (Tiles.Markers.RevoluteJointValueTrigger)"
 ---
 
 # RevoluteJointValueTrigger
@@ -15,5 +14,3 @@ Properties:
 
 ![RevoluteJointValueTrigger2X](../../assets/images/RevoluteJointValueTrigger2X.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Markers.RevoluteJointValueTrigger"` (text="RevoluteJointValueTrigger"). Content extracted verbatim; formatting adapted to Markdown.*

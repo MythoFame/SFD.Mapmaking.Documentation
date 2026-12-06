@@ -1,7 +1,6 @@
 ---
 title: "RevoluteJoint"
 category: "Tiles.Markers.RevoluteJoint"
-source: "EditorHelp_default.xml (Tiles.Markers.RevoluteJoint)"
 ---
 
 # RevoluteJoint
@@ -28,5 +27,3 @@ Note: Setting some values too high may cause the revolute joint to behave unexpe
 
 ![RevoluteJoint2X](../../assets/images/RevoluteJoint2X.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Markers.RevoluteJoint"` (text="RevoluteJoint"). Content extracted verbatim; formatting adapted to Markdown.*

@@ -1,7 +1,6 @@
 ---
 title: "SpawnTarget"
 category: "Tiles.Markers.SpawnTarget"
-source: "EditorHelp_default.xml (Tiles.Markers.SpawnTarget)"
 ---
 
 # SpawnTarget
@@ -21,5 +20,3 @@ Note: When interval is selected the minimum valid time is 200 ms! You should be 
 
 ![SpawnTarget2X](../../assets/images/SpawnTarget2X.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Markers.SpawnTarget"` (text="SpawnTarget"). Content extracted verbatim; formatting adapted to Markdown.*

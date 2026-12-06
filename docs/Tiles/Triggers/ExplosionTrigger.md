@@ -1,7 +1,6 @@
 ---
 title: "ExplosionTrigger"
 category: "Tiles.Triggers.ExplosionTrigger"
-source: "EditorHelp_default.xml (Tiles.Triggers.ExplosionTrigger)"
 ---
 
 # ExplosionTrigger
@@ -25,5 +24,3 @@ public void MyMethod(TriggerArgs args) { }
 
 ![ExplosionTrigger2X](../../assets/images/ExplosionTrigger2X.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Triggers.ExplosionTrigger"` (text="ExplosionTrigger"). Content extracted verbatim; formatting adapted to Markdown.*

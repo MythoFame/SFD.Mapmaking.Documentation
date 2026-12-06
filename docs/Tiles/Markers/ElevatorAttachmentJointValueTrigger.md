@@ -1,7 +1,6 @@
 ---
 title: "ElevatorAttachmentJointValueTrigger"
 category: "Tiles.Markers.ElevatorAttachmentJointValueTrigger"
-source: "EditorHelp_default.xml (Tiles.Markers.ElevatorAttachmentJointValueTrigger)"
 ---
 
 # ElevatorAttachmentJointValueTrigger
@@ -15,5 +14,3 @@ Properties:
 
 ![ElevatorAttachmentJointValueTrigger2X](../../assets/images/ElevatorAttachmentJointValueTrigger2X.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Markers.ElevatorAttachmentJointValueTrigger"` (text="ElevatorAttachmentJointValueTrigger"). Content extracted verbatim; formatting adapted to Markdown.*

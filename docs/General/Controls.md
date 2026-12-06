@@ -1,7 +1,6 @@
 ---
 title: "Controls"
 category: "General.Controls"
-source: "EditorHelp_default.xml (General.Controls)"
 ---
 
 # Controls
@@ -28,5 +27,3 @@ Useful controls:
 -You can hide the selection highlightning by pressing space.
 -You can see all objects referencing selected objects by activating CapsLock.
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="General.Controls"` (text="Controls"). Content extracted verbatim; formatting adapted to Markdown.*

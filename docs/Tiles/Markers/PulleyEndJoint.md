@@ -1,7 +1,6 @@
 ---
 title: "PulleyEndJoint"
 category: "Tiles.Markers.PulleyEndJoint"
-source: "EditorHelp_default.xml (Tiles.Markers.PulleyEndJoint)"
 ---
 
 # PulleyEndJoint
@@ -18,5 +17,3 @@ See PulleyJoint for more information.
 
 ![Tiles.Markers.PulleyJoint.png](../../assets/images/Tiles.Markers.PulleyJoint.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Markers.PulleyEndJoint"` (text="PulleyEndJoint"). Content extracted verbatim; formatting adapted to Markdown.*

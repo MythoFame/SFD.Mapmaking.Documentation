@@ -1,7 +1,6 @@
 ---
 title: "ElevatorAttachmentJoint"
 category: "Tiles.Markers.ElevatorAttachmentJoint"
-source: "EditorHelp_default.xml (Tiles.Markers.ElevatorAttachmentJoint)"
 ---
 
 # ElevatorAttachmentJoint
@@ -21,5 +20,3 @@ Properties:
 
 ![Tiles.Markers.ElevatorAttachmentJoint.png](../../assets/images/Tiles.Markers.ElevatorAttachmentJoint.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Markers.ElevatorAttachmentJoint"` (text="ElevatorAttachmentJoint"). Content extracted verbatim; formatting adapted to Markdown.*

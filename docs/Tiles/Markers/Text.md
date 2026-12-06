@@ -1,7 +1,6 @@
 ---
 title: "Text"
 category: "Tiles.Markers.Text"
-source: "EditorHelp_default.xml (Tiles.Markers.Text)"
 ---
 
 # Text
@@ -18,5 +17,3 @@ Properties:
 
 ![Text2X](../../assets/images/Text2X.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Markers.Text"` (text="Text"). Content extracted verbatim; formatting adapted to Markdown.*

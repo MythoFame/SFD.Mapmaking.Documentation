@@ -1,7 +1,6 @@
 ---
 title: "CameraAreaTrigger"
 category: "Tiles.Triggers.CameraAreaTrigger"
-source: "EditorHelp_default.xml (Tiles.Triggers.CameraAreaTrigger)"
 ---
 
 # CameraAreaTrigger
@@ -31,5 +30,3 @@ public void MyMethod(TriggerArgs args) { }
 
 ![CameraAreaTrigger2X](../../assets/images/CameraAreaTrigger2X.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Triggers.CameraAreaTrigger"` (text="CameraAreaTrigger"). Content extracted verbatim; formatting adapted to Markdown.*

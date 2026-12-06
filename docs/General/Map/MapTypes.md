@@ -1,7 +1,6 @@
 ---
 title: "Map Types"
 category: "General.Map.MapTypes"
-source: "EditorHelp_default.xml (General.Map.MapTypes)"
 ---
 
 # Map Types
@@ -45,5 +44,3 @@ All maps can be tested directly through the map editor. A few extra options exis
 - To test a specific campaign part simply select that part and test the map.
 - To test a specific survival wave open the test options and type in the survival wave number in the bottom of the window and test the map.
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="General.Map.MapTypes"` (text="Map Types"). Content extracted verbatim; formatting adapted to Markdown.*

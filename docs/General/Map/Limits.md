@@ -1,7 +1,6 @@
 ---
 title: "Limits (and bugs)"
 category: "General.Map.Limits"
-source: "EditorHelp_default.xml (General.Map.Limits)"
 ---
 
 # Limits (and bugs)
@@ -25,5 +24,3 @@ Chains of bodies connected by joints may stretch if a lighter body is supporting
 
 - If you need a dynamic tile to act as a static tile then convert it to a static tile (instead of welding it stuck).
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="General.Map.Limits"` (text="Limits (and bugs)"). Content extracted verbatim; formatting adapted to Markdown.*

@@ -1,7 +1,6 @@
 ---
 title: "SpawnFireCircleTrigger"
 category: "Tiles.Triggers.SpawnFireCircleTrigger"
-source: "EditorHelp_default.xml (Tiles.Triggers.SpawnFireCircleTrigger)"
 ---
 
 # SpawnFireCircleTrigger
@@ -32,5 +31,3 @@ public void MyMethod(TriggerArgs args) { }
 
 ![SpawnFireCircleTrigger2X](../../assets/images/SpawnFireCircleTrigger2X.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Triggers.SpawnFireCircleTrigger"` (text="SpawnFireCircleTrigger"). Content extracted verbatim; formatting adapted to Markdown.*

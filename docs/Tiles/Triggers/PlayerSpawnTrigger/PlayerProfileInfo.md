@@ -1,7 +1,6 @@
 ---
 title: "PlayerProfileInfo"
 category: "Tiles.Triggers.PlayerSpawnTrigger.PlayerProfileInfo"
-source: "EditorHelp_default.xml (Tiles.Triggers.PlayerSpawnTrigger.PlayerProfileInfo)"
 ---
 
 # PlayerProfileInfo
@@ -17,5 +16,3 @@ Properties:
 
 ![PlayerProfileInfo](../../../assets/images/PlayerProfileInfo.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Triggers.PlayerSpawnTrigger.PlayerProfileInfo"` (text="PlayerProfileInfo"). Content extracted verbatim; formatting adapted to Markdown.*

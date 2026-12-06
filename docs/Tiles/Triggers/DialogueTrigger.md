@@ -1,7 +1,6 @@
 ---
 title: "DialogueTrigger"
 category: "Tiles.Triggers.DialogueTrigger"
-source: "EditorHelp_default.xml (Tiles.Triggers.DialogueTrigger)"
 ---
 
 # DialogueTrigger
@@ -31,5 +30,3 @@ public void MyMethod(TriggerArgs args) { }
 
 ![PlayerSpawnTrigger](../../assets/images/PlayerSpawnTrigger.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Triggers.DialogueTrigger"` (text="DialogueTrigger"). Content extracted verbatim; formatting adapted to Markdown.*

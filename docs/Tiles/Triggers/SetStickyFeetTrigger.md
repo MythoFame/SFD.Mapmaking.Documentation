@@ -1,7 +1,6 @@
 ---
 title: "SetStickyFeetTrigger"
 category: "Tiles.Triggers.SetStickyFeetTrigger"
-source: "EditorHelp_default.xml (Tiles.Triggers.SetStickyFeetTrigger)"
 ---
 
 # SetStickyFeetTrigger
@@ -29,5 +28,3 @@ public void MyMethod(TriggerArgs args) { }
 
 ![SetStickyFeetTrigger2X](../../assets/images/SetStickyFeetTrigger2X.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Triggers.SetStickyFeetTrigger"` (text="SetStickyFeetTrigger"). Content extracted verbatim; formatting adapted to Markdown.*

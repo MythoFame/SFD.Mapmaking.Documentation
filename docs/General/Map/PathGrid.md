@@ -1,7 +1,6 @@
 ---
 title: "Path Grid"
 category: "General.Map.PathGrid"
-source: "EditorHelp_default.xml (General.Map.PathGrid)"
 ---
 
 # Path Grid
@@ -31,5 +30,3 @@ Shortcut Controls:
 - Use Ctrl+1-9 to change PathNode type or PathNodeConnection type quickly. Only works when all selected objects are of the same type (PathNodes or PathNodeConnections). This will speed up the process of creating a path grid.
 - You can also Ctrl+Drag a single PathNode to another (existing) PathNode to create a connection between them.
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="General.Map.PathGrid"` (text="Path Grid"). Content extracted verbatim; formatting adapted to Markdown.*

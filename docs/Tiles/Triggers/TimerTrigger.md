@@ -1,7 +1,6 @@
 ---
 title: "TimerTrigger"
 category: "Tiles.Triggers.TimerTrigger"
-source: "EditorHelp_default.xml (Tiles.Triggers.TimerTrigger)"
 ---
 
 # TimerTrigger
@@ -25,5 +24,3 @@ public void MyMethod(TriggerArgs args) { }
 
 ![TimerTrigger2X](../../assets/images/TimerTrigger2X.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Triggers.TimerTrigger"` (text="TimerTrigger"). Content extracted verbatim; formatting adapted to Markdown.*

@@ -1,7 +1,6 @@
 ---
 title: "World Start Commands"
 category: "General.Map.Properties.World Start Commands"
-source: "EditorHelp_default.xml (General.Map.Properties.World Start Commands)"
 ---
 
 # World Start Commands
@@ -27,5 +26,3 @@ You can set start items for all players by typing:
 
 Note: The host can override these startup parameters by typing the same command with different values.
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="General.Map.Properties.World Start Commands"` (text="World Start Commands"). Content extracted verbatim; formatting adapted to Markdown.*

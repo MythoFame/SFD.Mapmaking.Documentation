@@ -1,7 +1,6 @@
 ---
 title: "SpawnFireNodeTrigger"
 category: "Tiles.Triggers.SpawnFireNodeTrigger"
-source: "EditorHelp_default.xml (Tiles.Triggers.SpawnFireNodeTrigger)"
 ---
 
 # SpawnFireNodeTrigger
@@ -32,5 +31,3 @@ Note: For a constant stream of fire let a repeating timer with interval 200 acti
 
 ![SpawnFireNodeTrigger2X](../../assets/images/SpawnFireNodeTrigger2X.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Triggers.SpawnFireNodeTrigger"` (text="SpawnFireNodeTrigger"). Content extracted verbatim; formatting adapted to Markdown.*

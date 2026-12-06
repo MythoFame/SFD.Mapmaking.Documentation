@@ -1,7 +1,6 @@
 ---
 title: "Coloring"
 category: "Tiles.Coloring"
-source: "EditorHelp_default.xml (Tiles.Coloring)"
 ---
 
 # Coloring
@@ -18,5 +17,3 @@ Note: If the color palette menu is empty it means that the selected tiles can't 
 
 ![TileColoring.png](../assets/images/TileColoring.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Coloring"` (text="Coloring"). Content extracted verbatim; formatting adapted to Markdown.*

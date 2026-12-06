@@ -1,7 +1,6 @@
 ---
 title: "StartupTrigger"
 category: "Tiles.Triggers.StartupTrigger"
-source: "EditorHelp_default.xml (Tiles.Triggers.StartupTrigger)"
 ---
 
 # StartupTrigger
@@ -29,5 +28,3 @@ Note: The game will always try to call "public void AfterStartup()" if it exist 
 
 ![StartupTrigger2X](../../assets/images/StartupTrigger2X.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Triggers.StartupTrigger"` (text="StartupTrigger"). Content extracted verbatim; formatting adapted to Markdown.*

@@ -1,7 +1,6 @@
 ---
 title: "DoOnceTrigger"
 category: "Tiles.Triggers.DoOnceTrigger"
-source: "EditorHelp_default.xml (Tiles.Triggers.DoOnceTrigger)"
 ---
 
 # DoOnceTrigger
@@ -25,5 +24,3 @@ public void MyMethod(TriggerArgs args) { }
 
 ![DoOnceTrigger2X](../../assets/images/DoOnceTrigger2X.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Triggers.DoOnceTrigger"` (text="DoOnceTrigger"). Content extracted verbatim; formatting adapted to Markdown.*

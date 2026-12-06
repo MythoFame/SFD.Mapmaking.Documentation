@@ -1,7 +1,6 @@
 ---
 title: "OnUpdateTrigger"
 category: "Tiles.Triggers.OnUpdateTrigger"
-source: "EditorHelp_default.xml (Tiles.Triggers.OnUpdateTrigger)"
 ---
 
 # OnUpdateTrigger
@@ -25,5 +24,3 @@ public void MyMethod(TriggerArgs args) { }
 
 ![OnUpdateTrigger2X](../../assets/images/OnUpdateTrigger2X.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Triggers.OnUpdateTrigger"` (text="OnUpdateTrigger"). Content extracted verbatim; formatting adapted to Markdown.*

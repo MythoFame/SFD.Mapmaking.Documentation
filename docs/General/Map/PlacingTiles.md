@@ -1,7 +1,6 @@
 ---
 title: "Placing Tiles"
 category: "General.Map.PlacingTiles"
-source: "EditorHelp_default.xml (General.Map.PlacingTiles)"
 ---
 
 # Placing Tiles
@@ -16,5 +15,3 @@ Placing Tiles:
 
 ![General.PlacingTiles.png](../../assets/images/General.PlacingTiles.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="General.Map.PlacingTiles"` (text="Placing Tiles"). Content extracted verbatim; formatting adapted to Markdown.*

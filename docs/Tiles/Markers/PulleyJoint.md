@@ -1,7 +1,6 @@
 ---
 title: "PulleyJoint"
 category: "Tiles.Markers.PulleyJoint"
-source: "EditorHelp_default.xml (Tiles.Markers.PulleyJoint)"
 ---
 
 # PulleyJoint
@@ -22,5 +21,3 @@ Note: You must set up the 'Pulley End Joint' and 'Target Object Joint' correctly
 
 ![Tiles.Markers.PulleyJoint.png](../../assets/images/Tiles.Markers.PulleyJoint.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Markers.PulleyJoint"` (text="PulleyJoint"). Content extracted verbatim; formatting adapted to Markdown.*

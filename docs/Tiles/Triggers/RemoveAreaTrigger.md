@@ -1,7 +1,6 @@
 ---
 title: "RemoveAreaTrigger"
 category: "Tiles.Triggers.RemoveAreaTrigger"
-source: "EditorHelp_default.xml (Tiles.Triggers.RemoveAreaTrigger)"
 ---
 
 # RemoveAreaTrigger
@@ -27,5 +26,3 @@ public void MyMethod(TriggerArgs args) { }
 
 ![RemoveAreaTrigger2X](../../assets/images/RemoveAreaTrigger2X.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Triggers.RemoveAreaTrigger"` (text="RemoveAreaTrigger"). Content extracted verbatim; formatting adapted to Markdown.*

@@ -1,7 +1,6 @@
 ---
 title: "SpawnWeaponArea"
 category: "Tiles.Markers.SpawnWeaponArea"
-source: "EditorHelp_default.xml (Tiles.Markers.SpawnWeaponArea)"
 ---
 
 # SpawnWeaponArea
@@ -19,5 +18,3 @@ Note: You can make the SpawnWeaponArea dynamic and weld it to elevators or other
 
 ![SpawnWeaponArea](../../assets/images/SpawnWeaponArea.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Markers.SpawnWeaponArea"` (text="SpawnWeaponArea"). Content extracted verbatim; formatting adapted to Markdown.*

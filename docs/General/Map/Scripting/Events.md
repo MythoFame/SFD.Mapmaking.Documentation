@@ -1,7 +1,6 @@
 ---
 title: "Scripting Events"
 category: "General.Map.Scripting.Events"
-source: "EditorHelp_default.xml (General.Map.Scripting.Events)"
 ---
 
 # Scripting Events
@@ -27,5 +26,3 @@ Events.PlayerWeaponRemoved
 
 See the Script API code documentation and each event's detailed description for more details about each event and how to code for them.
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="General.Map.Scripting.Events"` (text="Scripting Events"). Content extracted verbatim; formatting adapted to Markdown.*

@@ -1,7 +1,6 @@
 ---
 title: "PlayerSpawnTrigger"
 category: "Tiles.Triggers.PlayerSpawnTrigger"
-source: "EditorHelp_default.xml (Tiles.Triggers.PlayerSpawnTrigger)"
 ---
 
 # PlayerSpawnTrigger
@@ -26,5 +25,3 @@ public void MyMethod(CreateTriggerArgs args) { }
 
 ![PlayerSpawnTrigger](../../assets/images/PlayerSpawnTrigger.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Triggers.PlayerSpawnTrigger"` (text="PlayerSpawnTrigger"). Content extracted verbatim; formatting adapted to Markdown.*

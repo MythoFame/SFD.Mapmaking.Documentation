@@ -1,7 +1,6 @@
 ---
 title: "OnPlayerDeathTrigger"
 category: "Tiles.Triggers.OnPlayerDeathTrigger"
-source: "EditorHelp_default.xml (Tiles.Triggers.OnPlayerDeathTrigger)"
 ---
 
 # OnPlayerDeathTrigger
@@ -28,5 +27,3 @@ public void MyMethod(TriggerArgs args) { }
 
 ![OnPlayerDeathTrigger2X](../../assets/images/OnPlayerDeathTrigger2X.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Triggers.OnPlayerDeathTrigger"` (text="OnPlayerDeathTrigger"). Content extracted verbatim; formatting adapted to Markdown.*

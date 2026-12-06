@@ -1,7 +1,6 @@
 ---
 title: "EnableTrigger"
 category: "Tiles.Triggers.EnableTrigger"
-source: "EditorHelp_default.xml (Tiles.Triggers.EnableTrigger)"
 ---
 
 # EnableTrigger
@@ -25,5 +24,3 @@ public void MyMethod(TriggerArgs args) { }
 
 ![EnableTrigger2X](../../assets/images/EnableTrigger2X.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Triggers.EnableTrigger"` (text="EnableTrigger"). Content extracted verbatim; formatting adapted to Markdown.*

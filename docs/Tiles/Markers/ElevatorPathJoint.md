@@ -1,7 +1,6 @@
 ---
 title: "ElevatorPathJoint"
 category: "Tiles.Markers.ElevatorPathJoint"
-source: "EditorHelp_default.xml (Tiles.Markers.ElevatorPathJoint)"
 ---
 
 # ElevatorPathJoint
@@ -19,5 +18,3 @@ Properties:
 
 ![Tiles.Markers.ElevatorPathJoint.png](../../assets/images/Tiles.Markers.ElevatorPathJoint.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Markers.ElevatorPathJoint"` (text="ElevatorPathJoint"). Content extracted verbatim; formatting adapted to Markdown.*

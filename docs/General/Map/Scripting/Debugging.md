@@ -1,7 +1,6 @@
 ---
 title: "Debugging"
 category: "General.Map.Scripting.Debugging"
-source: "EditorHelp_default.xml (General.Map.Scripting.Debugging)"
 ---
 
 # Debugging
@@ -22,5 +21,3 @@ A few limitations apply.
 - You can not edit and continue execution.
 - You will not be able to inspect any proxy objects (any classes from the ScriptAPI) you may hold as references. (Workaround involves first reading any values to private variables and then inspecting those.)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="General.Map.Scripting.Debugging"` (text="Debugging"). Content extracted verbatim; formatting adapted to Markdown.*

@@ -1,7 +1,6 @@
 ---
 title: "SpawnPlayer"
 category: "Tiles.Markers.SpawnPlayer"
-source: "EditorHelp_default.xml (Tiles.Markers.SpawnPlayer)"
 ---
 
 # SpawnPlayer
@@ -20,5 +19,3 @@ Properties:
 
 ![SpawnPlayer](../../assets/images/SpawnPlayer.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Markers.SpawnPlayer"` (text="SpawnPlayer"). Content extracted verbatim; formatting adapted to Markdown.*

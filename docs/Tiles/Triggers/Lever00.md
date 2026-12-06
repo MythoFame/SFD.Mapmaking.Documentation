@@ -1,7 +1,6 @@
 ---
 title: "Lever00 (ButtonTrigger)"
 category: "Tiles.Triggers.Lever00"
-source: "EditorHelp_default.xml (Tiles.Triggers.Lever00)"
 ---
 
 # Lever00 (ButtonTrigger)
@@ -27,5 +26,3 @@ public void MyMethod(TriggerArgs args) { }
 
 ![Lever00](../../assets/images/Lever00.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Triggers.Lever00"` (text="Lever00 (ButtonTrigger)"). Content extracted verbatim; formatting adapted to Markdown.*

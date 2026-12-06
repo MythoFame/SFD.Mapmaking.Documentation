@@ -1,7 +1,6 @@
 ---
 title: "ScriptTrigger"
 category: "Tiles.Triggers.ScriptTrigger"
-source: "EditorHelp_default.xml (Tiles.Triggers.ScriptTrigger)"
 ---
 
 # ScriptTrigger
@@ -25,5 +24,3 @@ public void MyMethod(TriggerArgs args) { }
 
 ![ScriptTrigger2X](../../assets/images/ScriptTrigger2X.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Triggers.ScriptTrigger"` (text="ScriptTrigger"). Content extracted verbatim; formatting adapted to Markdown.*

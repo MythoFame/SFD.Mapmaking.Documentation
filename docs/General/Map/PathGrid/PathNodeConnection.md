@@ -1,7 +1,6 @@
 ---
 title: "PathNodeConnection"
 category: "General.Map.PathGrid.PathNodeConnection"
-source: "EditorHelp_default.xml (General.Map.PathGrid.PathNodeConnection)"
 ---
 
 # PathNodeConnection
@@ -23,5 +22,3 @@ Parameters:
 
 ![PathNodeConnection2X](../../../assets/images/PathNodeConnection2X.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="General.Map.PathGrid.PathNodeConnection"` (text="PathNodeConnection"). Content extracted verbatim; formatting adapted to Markdown.*

@@ -1,7 +1,6 @@
 ---
 title: "RailJoint"
 category: "Tiles.Markers.RailJoint"
-source: "EditorHelp_default.xml (Tiles.Markers.RailJoint)"
 ---
 
 # RailJoint
@@ -22,5 +21,3 @@ See RailAttachmentJoint for more information.
 
 ![Tiles.Markers.RailAttachmentJoint.png](../../assets/images/Tiles.Markers.RailAttachmentJoint.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Markers.RailJoint"` (text="RailJoint"). Content extracted verbatim; formatting adapted to Markdown.*

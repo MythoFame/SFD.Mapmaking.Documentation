@@ -1,7 +1,6 @@
 ---
 title: "GroupMarker"
 category: "Tiles.Markers.GroupMarker"
-source: "EditorHelp_default.xml (Tiles.Markers.GroupMarker)"
 ---
 
 # GroupMarker
@@ -31,5 +30,3 @@ public void MyMethod(TriggerArgs args) { }
 
 ![GroupMarker2X](../../assets/images/GroupMarker2X.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Markers.GroupMarker"` (text="GroupMarker"). Content extracted verbatim; formatting adapted to Markdown.*

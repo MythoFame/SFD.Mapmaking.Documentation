@@ -1,7 +1,6 @@
 ---
 title: "DestroyTargets"
 category: "Tiles.Markers.DestroyTargets"
-source: "EditorHelp_default.xml (Tiles.Markers.DestroyTargets)"
 ---
 
 # DestroyTargets
@@ -19,5 +18,3 @@ Properties:
 
 ![DestroyTargets2X](../../assets/images/DestroyTargets2X.png)
 
----
-*Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Markers.DestroyTargets"` (text="DestroyTargets"). Content extracted verbatim; formatting adapted to Markdown.*
