@@ -9,7 +9,7 @@ In-game map editor Help from **Superfighters Deluxe**, extracted into Markdown.
 - Help content lives in `Content/Data/Misc/Language/EditorHelp_default.xml` (`<EditorHelp>/<EditorEntries>/<Entry category="..." text="...">` with ordered `<Text>` / `<Picture>` items).
 - `SFDHelpDialog.ShowEntry()` renders each `<Text>` as a label and each `<Picture>` either from `Content/Data/Misc/HelpImages/<name>` or from the game's tile/texture store (`Textures.TryGetTexture(name)`).
 - This repo preserves each unique `Entry` (`category` attribute) as one Markdown file, with `<Text>` content verbatim and `<Picture>` converted to `![]()` image links. Two exact-duplicate entries in the XML (`Tiles.Triggers.DestroyTrigger`, `Tiles.Triggers.PlayerSpawnTrigger.PlayerProfileInfo`) are stored once.
-- Images are copied under `assets/images/` (only images actually referenced by `<Picture>` in the help — 16 files from `Content/Data/Misc/HelpImages/` plus every referenced editor/tile icon resolved under `Content/Data/Images/`, 81 PNGs total).
+- Images are copied under `docs/assets/images/` (only images actually referenced by `<Picture>` in the help — 16 files from `Content/Data/Misc/HelpImages/` plus every referenced editor/tile icon resolved under `Content/Data/Images/`, 81 PNGs total).
 
 ## Contents — 94 help sections
 
@@ -24,13 +24,13 @@ Path mirrors the in-game help `category` (dots → folders). Example: `General.M
 - [PathZone](docs/General/Map/PathGrid/PathZone.md) — `General.Map.PathGrid.PathZone`
 - [Path Grid](docs/General/Map/PathGrid.md) — `General.Map.PathGrid`
 - [Placing Tiles](docs/General/Map/PlacingTiles.md) — `General.Map.PlacingTiles`
-- [World Start Commands](docs/General/Map/Properties/World Start Commands.md) — `General.Map.Properties.World Start Commands`
+- [World Start Commands](docs/General/Map/Properties/World-Start-Commands.md) — `General.Map.Properties.World Start Commands`
 - [Map Properties](docs/General/Map/Properties.md) — `General.Map.Properties`
 - [Debugging](docs/General/Map/Scripting/Debugging.md) — `General.Map.Scripting.Debugging`
 - [Scripting Events](docs/General/Map/Scripting/Events.md) — `General.Map.Scripting.Events`
 - [Scripting Timers](docs/General/Map/Scripting/Timers.md) — `General.Map.Scripting.Timers`
 - [Scripting](docs/General/Map/Scripting.md) — `General.Map.Scripting`
-- [Map Thumbnail](docs/General/Map/Thumbail.md) — `General.Map.Thumbail`
+- [Map Thumbnail](docs/General/Map/Thumbnail.md) — `General.Map.Thumbail`
 - [Map](docs/General/Map.md) — `General.Map`
 - [Superfighters Deluxe Map Editor](docs/General.md) — `General`
 - [Background Tiles](docs/Tiles/BackgroundTiles.md) — `Tiles.BackgroundTiles`
@@ -112,8 +112,16 @@ Path mirrors the in-game help `category` (dots → folders). Example: `General.M
 
 ## Assets
 
-- `assets/images/` — 81 PNGs, only what the help uses: 16 files from `Content/Data/Misc/HelpImages/` referenced by `<Picture>` plus every referenced tile/editor icon (e.g. `DistanceJoint2X.png` ← `Content/Data/Images/Editor/Joints/DistanceJoint2X.png`, `PortalD.png` ← `Content/Data/Images/Tiles/Solid/Active/PortalD.png`).
-- Markdown image links are relative (e.g. `![DistanceJoint2X](../../../assets/images/DistanceJoint2X.png)`).
+- `docs/assets/images/` — 81 PNGs, only what the help uses: 16 files from `Content/Data/Misc/HelpImages/` referenced by `<Picture>` plus every referenced tile/editor icon (e.g. `DistanceJoint2X.png` ← `Content/Data/Images/Editor/Joints/DistanceJoint2X.png`, `PortalD.png` ← `Content/Data/Images/Tiles/Solid/Active/PortalD.png`).
+- Markdown image links are relative (e.g. `![DistanceJoint2X](../../assets/images/DistanceJoint2X.png)`).
+
+## Docs site (MkDocs Material)
+
+- `mkdocs.yml` — default Material setup with light/dark palette toggle (`prefers-color-scheme`), `docs/` as `docs_dir`.
+- `docs/index.md` is the site landing page; `README.md` stays the GitHub landing page.
+- File names are cleaned for URLs (`World-Start-Commands.md`, `Thumbnail.md`); the original in-game `category` is always kept in frontmatter and in the page body.
+- `just serve` previews locally, `just build` runs the strict build, `just verify` checks image links.
+- `.github/workflows/deploy-docs.yml` builds on every push/PR and deploys to GitHub Pages (artifact) only from `master`. Enable it under repo Settings → Pages → Source: **GitHub Actions**.
 
 ## Extraction
 

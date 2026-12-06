@@ -21,7 +21,7 @@ Note: Placing SoundAreas in a separate marker layer is recommended as you can hi
 Note: You should keep a leveled sound intensity across all sound areas in your map.
 Note: Volume Intensity is multiplied with the Ambient Sound setting. So users can turn this effect off.
 
-![SoundArea2X](../../../assets/images/SoundArea2X.png)
+![SoundArea2X](../../assets/images/SoundArea2X.png)
 
 ---
 *Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Markers.SoundArea"` (text="SoundArea"). Content extracted verbatim; formatting adapted to Markdown.*

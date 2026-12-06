@@ -19,7 +19,7 @@ Properties:
 
 Note: When interval is selected the minimum valid time is 200 ms! You should be careful with many SpawnTargets on your map as it will create more objects to handle. The map may end up unplayable if used careless.
 
-![SpawnTarget2X](../../../assets/images/SpawnTarget2X.png)
+![SpawnTarget2X](../../assets/images/SpawnTarget2X.png)
 
 ---
 *Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Markers.SpawnTarget"` (text="SpawnTarget"). Content extracted verbatim; formatting adapted to Markdown.*

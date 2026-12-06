@@ -14,17 +14,17 @@ You can create your own thumbnail image or use the built in tools to create one 
 
 1: First we changed the test options to disable spawning (F6):
 
-![thumbnail_options.png](../../../assets/images/thumbnail_options.png)
+![thumbnail_options.png](../../assets/images/thumbnail_options.png)
 
 2: Then start your map (F5).
 
 3: While in the map enable the debug camera and thumbnail view finder (F7).
 
-![thumbnail_debug_camera.png](../../../assets/images/thumbnail_debug_camera.png)
+![thumbnail_debug_camera.png](../../assets/images/thumbnail_debug_camera.png)
 
 4: Now you can zoom using the scroll wheel and fine-adjust your zoom by holding shift while scrolling. Move your camera around until you find the thumbnail you want. The white rectangle represent the thumbnail image area.
 
-![thumbail_capture_screen.png](../../../assets/images/thumbail_capture_screen.png)
+![thumbail_capture_screen.png](../../assets/images/thumbail_capture_screen.png)
 
 5: Then you press PrintScreen.
 

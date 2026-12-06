@@ -18,7 +18,7 @@ Properties:
 - Spawn Team: Initial team the player will have upon spawn in campaing mode. In other modes determines where teams can spawn. Team 1 will spawn at SpawnPlayer marked with Team 1, Team 2 at Team 2, etc...
 - Profile Info: Profile info to apply to player. Not applicable in versus mode.
 
-![SpawnPlayer](../../../assets/images/SpawnPlayer.png)
+![SpawnPlayer](../../assets/images/SpawnPlayer.png)
 
 ---
 *Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Markers.SpawnPlayer"` (text="SpawnPlayer"). Content extracted verbatim; formatting adapted to Markdown.*

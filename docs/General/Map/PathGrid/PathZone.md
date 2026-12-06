@@ -21,7 +21,7 @@ Parameters:
 Performance tip:
 Only use path zones where needed.
 
-![PathZone2XIcon](../../../../assets/images/PathZone2XIcon.png)
+![PathZone2XIcon](../../../assets/images/PathZone2XIcon.png)
 
 ---
 *Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="General.Map.PathGrid.PathZone"` (text="PathZone"). Content extracted verbatim; formatting adapted to Markdown.*

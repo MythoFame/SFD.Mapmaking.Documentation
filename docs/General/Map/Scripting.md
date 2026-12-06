@@ -15,9 +15,9 @@ OBS: Scripting is targeted for users who knows a bit of C#. If you don't know an
 Scripting allows you to control the map in different ways by writing your own code. 
 You can open the script window by pressing the Script-tab in the upper right corner of the map editor.
 
-![ScriptButtonLocation.png](../../../assets/images/ScriptButtonLocation.png)
+![ScriptButtonLocation.png](../../assets/images/ScriptButtonLocation.png)
 
-![ScriptEditor.png](../../../assets/images/ScriptEditor.png)
+![ScriptEditor.png](../../assets/images/ScriptEditor.png)
 
 Pressing the help button in the Script Editor will open up the Superfighters Deluxe Script API. Here you can navigate the available API for SFD. 
 By default a page to "GameScriptInterface Class Reference" will be opened. It's in this class all your code in the Script Editor will be compiled into. Here you can see you have access to one property called "Game" which gives you access to the SFD Script API and all its methods and properties.
@@ -27,7 +27,7 @@ The most basic trigger is the StartupTrigger that calls a method of your choice 
 public void MyCustomMethod(TriggerArgs args) { /* Method body here */ }
 If any trigger calls a method that's not in the script the script for the map will stop with a warning but the game will continue.
 
-![ScriptEditorStartupExample.png](../../../assets/images/ScriptEditorStartupExample.png)
+![ScriptEditorStartupExample.png](../../assets/images/ScriptEditorStartupExample.png)
 
 All methods called by triggers in your code must have the following signature:
 public void MyMethod(TriggerArgs args) { /* Method body here */ }

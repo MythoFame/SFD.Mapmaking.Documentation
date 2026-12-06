@@ -24,7 +24,7 @@ public void MyMethod(CreateTriggerArgs args) { }
 - args.CreatedObject: The created object of type IObject. IObject createdObject = args.CreatedObject;
 - args.Handled: Flag indicating if code has handled the event completely and if any chained events should be stopped.
 
-![SpawnObjectTrigger2X](../../../assets/images/SpawnObjectTrigger2X.png)
+![SpawnObjectTrigger2X](../../assets/images/SpawnObjectTrigger2X.png)
 
 ---
 *Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Triggers.SpawnObjectTrigger"` (text="SpawnObjectTrigger"). Content extracted verbatim; formatting adapted to Markdown.*

@@ -13,7 +13,7 @@ ConveyorBeltValueTrigger can change values on ConveyorBelt00A, ConveyorBelt00B, 
 Properties: 
 - ConveyorBelt Targets: ConveyorBelts to be updated when this trigger is activated.
 
-![ConveyorBeltValueTrigger2X](../../../assets/images/ConveyorBeltValueTrigger2X.png)
+![ConveyorBeltValueTrigger2X](../../assets/images/ConveyorBeltValueTrigger2X.png)
 
 ---
 *Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Markers.ConveyorBeltValueTrigger"` (text="ConveyorBeltValueTrigger"). Content extracted verbatim; formatting adapted to Markdown.*

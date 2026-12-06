@@ -18,9 +18,9 @@ Properties:
 
 Note: You must set up the 'Pulley End Joint' and 'Target Object Joint' correctly for this joint to work.
 
-![PulleyJoint2X](../../../assets/images/PulleyJoint2X.png)
+![PulleyJoint2X](../../assets/images/PulleyJoint2X.png)
 
-![Tiles.Markers.PulleyJoint.png](../../../assets/images/Tiles.Markers.PulleyJoint.png)
+![Tiles.Markers.PulleyJoint.png](../../assets/images/Tiles.Markers.PulleyJoint.png)
 
 ---
 *Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Markers.PulleyJoint"` (text="PulleyJoint"). Content extracted verbatim; formatting adapted to Markdown.*

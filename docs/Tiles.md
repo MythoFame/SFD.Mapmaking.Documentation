@@ -18,7 +18,7 @@ There are a few different types of tiles, mainly:
 Note: You can see additional information about a selected tile in the information area to the right. 
 Note: A box with a question mark will be visible if there exist extra information about the tile you have selected. Click the box to view the information.
 
-![TileInformation.png](../assets/images/TileInformation.png)
+![TileInformation.png](assets/images/TileInformation.png)
 
 ---
 *Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles"` (text="Tiles"). Content extracted verbatim; formatting adapted to Markdown.*

@@ -17,9 +17,9 @@ Properties:
 
 Note: Don't forget set properties on both portals to set up a connection both ways!
 
-![PortalU](../../../assets/images/PortalU.png)
+![PortalU](../../assets/images/PortalU.png)
 
-![PortalD](../../../assets/images/PortalD.png)
+![PortalD](../../assets/images/PortalD.png)
 
 ---
 *Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.SolidTiles.Portals"` (text="Portals"). Content extracted verbatim; formatting adapted to Markdown.*

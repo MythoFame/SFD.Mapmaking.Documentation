@@ -19,9 +19,9 @@ Properties:
 
 Note: You may need to experiment with the forces to get the result you want as different objects have different weight.
 
-![PullJoint2X](../../../assets/images/PullJoint2X.png)
+![PullJoint2X](../../assets/images/PullJoint2X.png)
 
-![Tiles.Markers.PullJoint.png](../../../assets/images/Tiles.Markers.PullJoint.png)
+![Tiles.Markers.PullJoint.png](../../assets/images/Tiles.Markers.PullJoint.png)
 
 ---
 *Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Markers.PullJoint"` (text="PullJoint"). Content extracted verbatim; formatting adapted to Markdown.*

@@ -28,7 +28,7 @@ public void MyMethod(TriggerArgs args) { }
 - args.Sender: The player activating the button of type IPlayer or the activating trigger of type IObjectTrigger. Can be null.
 - args.Handled: Flag indicating if code has handled the event completely and if any chained events should be stopped.
 
-![Button00](../../../assets/images/Button00.png)
+![Button00](../../assets/images/Button00.png)
 
 ---
 *Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Triggers.EditorTestButton00"` (text="EditorTestButton00 (ButtonTrigger)"). Content extracted verbatim; formatting adapted to Markdown.*

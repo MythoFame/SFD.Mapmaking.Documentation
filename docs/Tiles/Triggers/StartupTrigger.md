@@ -27,7 +27,7 @@ public void MyMethod(TriggerArgs args) { }
 Note: The game will always try to call "public void OnStartup()" if it exist during the startup with our without StartupTriggers.
 Note: The game will always try to call "public void AfterStartup()" if it exist after the startup with our without StartupTriggers.
 
-![StartupTrigger2X](../../../assets/images/StartupTrigger2X.png)
+![StartupTrigger2X](../../assets/images/StartupTrigger2X.png)
 
 ---
 *Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Triggers.StartupTrigger"` (text="StartupTrigger"). Content extracted verbatim; formatting adapted to Markdown.*

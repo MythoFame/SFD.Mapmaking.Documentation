@@ -30,7 +30,7 @@ public void MyMethod(TriggerArgs args) { }
 
 Note: For a constant stream of fire let a repeating timer with interval 200 activate a SpawnFireNodeTrigger. You may want to tinker with some values to get the right result.
 
-![SpawnFireNodeTrigger2X](../../../assets/images/SpawnFireNodeTrigger2X.png)
+![SpawnFireNodeTrigger2X](../../assets/images/SpawnFireNodeTrigger2X.png)
 
 ---
 *Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Triggers.SpawnFireNodeTrigger"` (text="SpawnFireNodeTrigger"). Content extracted verbatim; formatting adapted to Markdown.*

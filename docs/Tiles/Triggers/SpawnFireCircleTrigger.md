@@ -30,7 +30,7 @@ public void MyMethod(TriggerArgs args) { }
 - args.Sender: The activating trigger of type IObjectTrigger. Can be null.
 - args.Handled: Flag indicating if code has handled the event completely and if any chained events should be stopped.
 
-![SpawnFireCircleTrigger2X](../../../assets/images/SpawnFireCircleTrigger2X.png)
+![SpawnFireCircleTrigger2X](../../assets/images/SpawnFireCircleTrigger2X.png)
 
 ---
 *Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Triggers.SpawnFireCircleTrigger"` (text="SpawnFireCircleTrigger"). Content extracted verbatim; formatting adapted to Markdown.*

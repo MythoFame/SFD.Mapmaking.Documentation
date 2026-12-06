@@ -21,7 +21,7 @@ Parameters:
 - Cost Multiplier: Range [0.0-999.0] Cost multiplier for how much this path cost to take. The normal cost for a connection is its distance. You can influence this distance by this modifier influencing bots which path to take (bots take the path with the least "cost").
 - Enable With Activators: If this path connection can be enabled with activators (IObjectActivateTriggers). Bots will try to activate these if the connection isn't enabled.
 
-![PathNodeConnection2X](../../../../assets/images/PathNodeConnection2X.png)
+![PathNodeConnection2X](../../../assets/images/PathNodeConnection2X.png)
 
 ---
 *Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="General.Map.PathGrid.PathNodeConnection"` (text="PathNodeConnection"). Content extracted verbatim; formatting adapted to Markdown.*

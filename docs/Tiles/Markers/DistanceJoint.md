@@ -17,9 +17,9 @@ Properties:
 - Line Visual: Graphical line type.
 - Length Type: Fixed can't shrink or grow. Elastic can shrink and extend to its original length.
 
-![DistanceJoint2X](../../../assets/images/DistanceJoint2X.png)
+![DistanceJoint2X](../../assets/images/DistanceJoint2X.png)
 
-![Tiles.Markers.DistanceJoint.png](../../../assets/images/Tiles.Markers.DistanceJoint.png)
+![Tiles.Markers.DistanceJoint.png](../../assets/images/Tiles.Markers.DistanceJoint.png)
 
 ---
 *Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Markers.DistanceJoint"` (text="DistanceJoint"). Content extracted verbatim; formatting adapted to Markdown.*

@@ -16,7 +16,7 @@ Properties:
 - Text Alignment: Text Alignment
 - Scale: Scale
 
-![BgText2X](../../../assets/images/BgText2X.png)
+![BgText2X](../../assets/images/BgText2X.png)
 
 ---
 *Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Markers.BgText"` (text="BgText"). Content extracted verbatim; formatting adapted to Markdown.*

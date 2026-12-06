@@ -26,7 +26,7 @@ public void MyMethod(TriggerArgs args) { }
 - args.Sender: The activating object of type BaseObject. Can be null.
 - args.Handled: Flag indicating if code has handled the event completely and if any chained events should be stopped.
 
-![AlternatingTrigger2X](../../../assets/images/AlternatingTrigger2X.png)
+![AlternatingTrigger2X](../../assets/images/AlternatingTrigger2X.png)
 
 ---
 *Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Triggers.AlternatingTrigger"` (text="AlternatingTrigger"). Content extracted verbatim; formatting adapted to Markdown.*

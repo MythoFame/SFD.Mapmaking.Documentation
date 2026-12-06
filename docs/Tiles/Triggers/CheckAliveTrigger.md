@@ -29,7 +29,7 @@ public void MyMethod(TriggerArgs args) { }
 - args.Sender: The activating object of type BaseObject. Can be null.
 - args.Handled: Flag indicating if code has handled the event completely and if any chained events should be stopped.
 
-![CheckAliveTrigger2X](../../../assets/images/CheckAliveTrigger2X.png)
+![CheckAliveTrigger2X](../../assets/images/CheckAliveTrigger2X.png)
 
 ---
 *Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Triggers.CheckAliveTrigger"` (text="CheckAliveTrigger"). Content extracted verbatim; formatting adapted to Markdown.*

@@ -15,7 +15,7 @@ Properties:
 
 Note: This joint is used together by other joints: ObjectDistanceJoint, PulleyJoint, PulleyEndJoint, PullJoint, RailJoint.
 
-![TargetObjectJoint2X](../../../assets/images/TargetObjectJoint2X.png)
+![TargetObjectJoint2X](../../assets/images/TargetObjectJoint2X.png)
 
 ---
 *Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Markers.TargetObjectJoint"` (text="TargetObjectJoint"). Content extracted verbatim; formatting adapted to Markdown.*

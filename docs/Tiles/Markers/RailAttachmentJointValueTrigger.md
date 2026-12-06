@@ -13,7 +13,7 @@ RailAttachmentJointValueTrigger can change values on a RailAttachmentJoint when 
 Properties:
 - RailAttachmentJoint Target: RailAttachmentJoint to be updated when this trigger is activated.
 
-![RailAttachmentJointValueTrigger2X](../../../assets/images/RailAttachmentJointValueTrigger2X.png)
+![RailAttachmentJointValueTrigger2X](../../assets/images/RailAttachmentJointValueTrigger2X.png)
 
 ---
 *Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Markers.RailAttachmentJointValueTrigger"` (text="RailAttachmentJointValueTrigger"). Content extracted verbatim; formatting adapted to Markdown.*

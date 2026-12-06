@@ -29,7 +29,7 @@ Here's what might happen if you have two AlterCollisionTiles (A and B) to the sa
 5: AlterCollisionTile B now removes Q from its targets and restores collision for Q (from current "full collision" (from step 4) to old stored values "no collision" (from step 2) as Q had that collision when Q was added to B).
 You can't chain multiple AlterCollisonTiles. Instead only use 1 AlterCollisionTile on any given object at any given time.
 
-![AlterCollisionTile2X](../../../assets/images/AlterCollisionTile2X.png)
+![AlterCollisionTile2X](../../assets/images/AlterCollisionTile2X.png)
 
 ---
 *Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Markers.AlterCollisionTile"` (text="AlterCollisionTile"). Content extracted verbatim; formatting adapted to Markdown.*

@@ -26,7 +26,7 @@ public void MyMethod(TriggerArgs args) { }
 - args.Sender: The removed/killed player of type IPlayer or the activating trigger of type IObjectTrigger. Can be null.
 - args.Handled: Flag indicating if code has handled the event completely and if any chained events should be stopped.
 
-![OnPlayerDeathTrigger2X](../../../assets/images/OnPlayerDeathTrigger2X.png)
+![OnPlayerDeathTrigger2X](../../assets/images/OnPlayerDeathTrigger2X.png)
 
 ---
 *Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Triggers.OnPlayerDeathTrigger"` (text="OnPlayerDeathTrigger"). Content extracted verbatim; formatting adapted to Markdown.*

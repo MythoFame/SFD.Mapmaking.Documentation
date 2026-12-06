@@ -16,7 +16,7 @@ Properties:
 - Text Alignment: Text Alignment
 - Scale: Scale
 
-![Text2X](../../../assets/images/Text2X.png)
+![Text2X](../../assets/images/Text2X.png)
 
 ---
 *Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Markers.Text"` (text="Text"). Content extracted verbatim; formatting adapted to Markdown.*

@@ -17,7 +17,7 @@ Place the SpawnWeaponAreas slightly above the ground for best effect as the game
 Note: You can rotate SpawnWeaponAreas in order to cover longer stairs and other slopes more efficient.
 Note: You can make the SpawnWeaponArea dynamic and weld it to elevators or other dynamic objects.
 
-![SpawnWeaponArea](../../../assets/images/SpawnWeaponArea.png)
+![SpawnWeaponArea](../../assets/images/SpawnWeaponArea.png)
 
 ---
 *Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Markers.SpawnWeaponArea"` (text="SpawnWeaponArea"). Content extracted verbatim; formatting adapted to Markdown.*

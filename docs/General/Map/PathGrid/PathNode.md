@@ -21,7 +21,7 @@ Parameters:
 - Dynamic Connections: Dynamic connections scan the nearby area after suitable connections to setup. Useful for dynamic objects that can move around after spawning.
 - Elevator Node: If this path node should be considered as an elevator that's going back and forth that bots might have to wait for before being able to navigate.
 
-![PathNode2X](../../../../assets/images/PathNode2X.png)
+![PathNode2X](../../../assets/images/PathNode2X.png)
 
 ---
 *Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="General.Map.PathGrid.PathNode"` (text="PathNode"). Content extracted verbatim; formatting adapted to Markdown.*

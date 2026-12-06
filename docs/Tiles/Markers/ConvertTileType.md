@@ -19,7 +19,7 @@ Properties:
 
 Note: Certain tiles are not designed to have it's type changed from static to dynamic or vice versa. You will notice if certain converted tiles behave strange.
 
-![ConvertTileType2X](../../../assets/images/ConvertTileType2X.png)
+![ConvertTileType2X](../../assets/images/ConvertTileType2X.png)
 
 ---
 *Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Markers.ConvertTileType"` (text="ConvertTileType"). Content extracted verbatim; formatting adapted to Markdown.*

@@ -17,9 +17,9 @@ Properties:
 - Max Motor Torque: Maximum motor torque to be used.
 - Acceleration Distance: Distance from the path joints which the speed will accelerate and deaccelerate.
 
-![ElevatorAttachmentJoint2X](../../../assets/images/ElevatorAttachmentJoint2X.png)
+![ElevatorAttachmentJoint2X](../../assets/images/ElevatorAttachmentJoint2X.png)
 
-![Tiles.Markers.ElevatorAttachmentJoint.png](../../../assets/images/Tiles.Markers.ElevatorAttachmentJoint.png)
+![Tiles.Markers.ElevatorAttachmentJoint.png](../../assets/images/Tiles.Markers.ElevatorAttachmentJoint.png)
 
 ---
 *Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Markers.ElevatorAttachmentJoint"` (text="ElevatorAttachmentJoint"). Content extracted verbatim; formatting adapted to Markdown.*

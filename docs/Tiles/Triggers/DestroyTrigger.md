@@ -23,7 +23,7 @@ public void MyMethod(TriggerArgs args) { }
 - args.Sender: The activating trigger of type IObjectTrigger. Can be null.
 - args.Handled: Flag indicating if code has handled the event completely and if any chained events should be stopped.
 
-![DestroyTrigger2X](../../../assets/images/DestroyTrigger2X.png)
+![DestroyTrigger2X](../../assets/images/DestroyTrigger2X.png)
 
 ---
 *Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Triggers.DestroyTrigger"` (text="DestroyTrigger"). Content extracted verbatim; formatting adapted to Markdown.*

@@ -18,9 +18,9 @@ Note: If the TargetObjectJoint.TargetObject property targets an object the rail 
 
 See RailAttachmentJoint for more information.
 
-![RailJoint2X](../../../assets/images/RailJoint2X.png)
+![RailJoint2X](../../assets/images/RailJoint2X.png)
 
-![Tiles.Markers.RailAttachmentJoint.png](../../../assets/images/Tiles.Markers.RailAttachmentJoint.png)
+![Tiles.Markers.RailAttachmentJoint.png](../../assets/images/Tiles.Markers.RailAttachmentJoint.png)
 
 ---
 *Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Markers.RailJoint"` (text="RailJoint"). Content extracted verbatim; formatting adapted to Markdown.*

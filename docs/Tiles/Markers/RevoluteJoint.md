@@ -26,7 +26,7 @@ Note: By default the revolute joint will rotate around freely. Experiment with t
 Note: Certain groups of objects may not rotate well. Rotation will be better if the revolute joint is exactly over one of the objects. If you weld together many objects consider to let the revolute joint connect to the heviest of the objects to ensure stability.
 Note: Setting some values too high may cause the revolute joint to behave unexpected.
 
-![RevoluteJoint2X](../../../assets/images/RevoluteJoint2X.png)
+![RevoluteJoint2X](../../assets/images/RevoluteJoint2X.png)
 
 ---
 *Source: Superfighters Deluxe `Content/Data/Misc/Language/EditorHelp_default.xml`, Entry `category="Tiles.Markers.RevoluteJoint"` (text="RevoluteJoint"). Content extracted verbatim; formatting adapted to Markdown.*
