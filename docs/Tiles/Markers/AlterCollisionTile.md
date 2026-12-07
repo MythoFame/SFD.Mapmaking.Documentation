@@ -12,7 +12,7 @@ Properties:
 - Target Objects: Selected objects to affect.
 - Disable collision between objects: Determines if selected objects should ignore collision against each other.
 - Disable projectile hit: Determines if selected objects should ignore projectile collision.
-- Disable projectile hit: Determines if selected objects should ignore player melee damage.
+- Disable player melee: Determines if selected objects should ignore player melee damage.
 - disable categoryBits: This alters categoryBits on the box2D body (and its fixtures) directly on marked target objects. Type FFFF to ignore everything on the map.
 - disable maskBits: This alters maskBits on the box2D body (and its fixtures) directly on marked target objects. Type FFFF to ignore everything on the map.
 - disable aboveBits: This alters aboveBits on the box2D body (and its fixtures) directly on marked target objects. aboveBits is something unique for SFD and makes debris mostly collide on top of objects but not underneath. Type FFFF to ignore everything on the map.
