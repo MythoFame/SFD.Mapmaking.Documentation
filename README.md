@@ -6,6 +6,8 @@
 
 The in-game map editor help from Superfighters Deluxe, as readable documentation
 
+[![GitHub deployments](https://img.shields.io/github/deployments/MythoFame/SFD.Mapmaking.Documentation/github-pages)](https://github.com/MythoFame/SFD.Mapmaking.Documentation/deployments)
+
 </div>
 
 Start with the [Map Editor](docs/index.md) homepage, then browse the sidebar: controls, map setup, layers, scripting, path grid, tile types, markers and joints, and every trigger reference.
