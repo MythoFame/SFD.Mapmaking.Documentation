@@ -15,8 +15,12 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      # Repo uses SHA-256 object format; the runner's git defaults to
+      # SHA-1 and otherwise can't fetch by SHA (actions/checkout#1843).
+      GIT_DEFAULT_HASH: sha256
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
