@@ -2,8 +2,7 @@ name: Deploy docs
 
 on:
   push:
-    branches: [master, dev]
-  pull_request:
+    branches: [master]
   workflow_dispatch:
 
 permissions:
@@ -23,7 +22,7 @@ jobs:
           python-version: "3.x"
       - run: pip install mkdocs
       - run: mkdocs build --strict
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: site
 
