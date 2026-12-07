@@ -5,8 +5,6 @@ category: "General.Map.Thumbail"
 
 # Map Thumbnail
 
-*Help category:* `General.Map.Thumbail`
-
 The thumbnail must be 360x180 or 720x360 in resolution and be of type PNG. You can find the property to select the thumbnail image among the map properties.
 
 You can create your own thumbnail image or use the built in tools to create one in SFD. This is the process we used to create the thumbnails for the official maps:

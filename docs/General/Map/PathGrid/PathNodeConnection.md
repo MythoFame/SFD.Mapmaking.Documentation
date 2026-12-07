@@ -5,13 +5,12 @@ category: "General.Map.PathGrid.PathNodeConnection"
 
 # PathNodeConnection
 
-*Help category:* `General.Map.PathGrid.PathNodeConnection`
-
 PathNodeConnection:
 
 The path node connection binds together path nodes. The connection can be of different types telling bots how to navigate between different path nodes.
 
 Parameters:
+
 - Connection Enabled: If this path connection is enabled.
 - Path Node A: Source PathNode.
 - Path Node B: Destination PathNode.

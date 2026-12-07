@@ -5,8 +5,6 @@ category: "Tiles.Markers"
 
 # Markers and Joints
 
-*Help category:* `Tiles.Markers`
-
 Markers and Joints:
 
 - Placing markers such as SpawnPlayer, SpawnWeaponArea and SpawnUnknown makes your map more dynamic for each round.

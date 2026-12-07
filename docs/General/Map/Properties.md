@@ -5,8 +5,6 @@ category: "General.Map.Properties"
 
 # Map Properties
 
-*Help category:* `General.Map.Properties`
-
 Map Properties:
 
 The properties for the map are only visible when you have nothing else selected.

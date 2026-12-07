@@ -5,11 +5,10 @@ category: "Tiles.Markers.ElevatorAttachmentJoint"
 
 # ElevatorAttachmentJoint
 
-*Help category:* `Tiles.Markers.ElevatorAttachmentJoint`
-
 ElevatorAttachmentJoint:
 
-Properties: 
+Properties:
+
 - Target Elevator Path: The elevator path to be used by the elevator.
 - Target Object: Target object that will be the elevator.
 - Motor Speed: The speed the elevator should move with.

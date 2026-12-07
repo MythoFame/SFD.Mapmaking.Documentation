@@ -5,11 +5,10 @@ category: "Tiles.Markers.WeldJoint"
 
 # WeldJoint
 
-*Help category:* `Tiles.Markers.WeldJoint`
-
 WeldJoint:
 
 Properties:
+
 - Target Objects: Objects to weld together.
 - Platform Collision: Unified platform collision will make the welded objects act as one whole object against platforms.
 

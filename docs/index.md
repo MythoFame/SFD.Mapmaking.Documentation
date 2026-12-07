@@ -5,8 +5,6 @@ category: "General"
 
 # Superfighters Deluxe Map Editor
 
-*Help category:* `General`
-
 Welcome to the Superfighters Deluxe Map Editor!
 
 Getting Started:

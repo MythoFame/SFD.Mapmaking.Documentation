@@ -5,11 +5,10 @@ category: "Tiles.Markers.AlterCollisionTile"
 
 # AlterCollisionTile
 
-*Help category:* `Tiles.Markers.AlterCollisionTile`
-
 AlterCollisionTile is a marker that can change collision properties on selected target objects.
 
 Properties:
+
 - Target Objects: Selected objects to affect.
 - Disable collision between objects: Determines if selected objects should ignore collision against each other.
 - Disable projectile hit: Determines if selected objects should ignore projectile collision.

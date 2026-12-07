@@ -5,8 +5,6 @@ category: "Tiles.Markers.SpawnWeapon"
 
 # SpawnWeapon
 
-*Help category:* `Tiles.Markers.SpawnWeapon`
-
 SpawnWeapon marker:
 
 Specifies spawn chances for weapon and items at one individual point in the map.

@@ -5,7 +5,3 @@ category: "Tiles.MiscTiles"
 
 # Other Tiles
 
-*Help category:* `Tiles.MiscTiles`
-
-
-

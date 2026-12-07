@@ -5,11 +5,10 @@ category: "Tiles.SolidTiles.Portals"
 
 # Portals
 
-*Help category:* `Tiles.SolidTiles.Portals`
-
 Portals:
 
 Properties:
+
 - Destination: To connect to another portal simply press the 'Destination' button in the properties window and then select the other portal in the editor window.
 - Enter Direction: The way a character must enter a portal.
 - Exit Direction: The way a character will exiting a portal.

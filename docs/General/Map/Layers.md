@@ -5,8 +5,6 @@ category: "General.Map.Layers"
 
 # Layers
 
-*Help category:* `General.Map.Layers`
-
 Layers:
 
 Layers is the best way to keep track of overlapping tiles. You can add, copy and remove layers and arrange the order by using the Layers control in the top-right part of the editor.

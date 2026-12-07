@@ -5,12 +5,11 @@ category: "Tiles.Triggers.SpawnObjectTrigger"
 
 # SpawnObjectTrigger
 
-*Help category:* `Tiles.Triggers.SpawnObjectTrigger`
-
 SpawnObjectTrigger:
 Spawns an object when activated.
-	  
+
 Basic Trigger Properties:
+
 - Activate On Startup: Controls if the trigger should be activated on startup. Default false.
 - Activate Triggers: Activate selected triggers after this trigger has been activated.
 - Script Method: Name of the script method to run when this trigger is activated.
@@ -18,6 +17,7 @@ Basic Trigger Properties:
 
 Script Method: "MyMethod"
 public void MyMethod(CreateTriggerArgs args) { }
+
 - args.Caller: The calling SpawnObjectTrigger of type IObjectTrigger.
 - args.Sender: The activating trigger of type IObjectTrigger. Can be null.
 - args.CreatedObject: The created object of type IObject. IObject createdObject = args.CreatedObject;

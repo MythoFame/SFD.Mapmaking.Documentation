@@ -5,8 +5,6 @@ category: "Tiles.Markers.SpawnWeaponAreaCeiling"
 
 # SpawnWeaponAreaCeiling
 
-*Help category:* `Tiles.Markers.SpawnWeaponAreaCeiling`
-
 SpawnWeaponAreaCeiling marker:
 
 A special tile that works together with SpawnWeaponAreas. When placed above a SpawnWeaponArea the SpawnWeaponAreaCeiling will act as a static tile making supply crates spawn directly underneath the SpawnWeaponAreaCeiling.

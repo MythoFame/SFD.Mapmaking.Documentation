@@ -5,14 +5,13 @@ category: "Tiles.Markers.ConvertTileType"
 
 # ConvertTileType
 
-*Help category:* `Tiles.Markers.ConvertTileType`
-
 ConvertTileType marker:
 
 With this tile you can select several objects to change their object type to either "Static" or "Dynamic".
 Static tiles won't move. Dynamic tiles will be affected by physics.
 
 Properties:
+
 - Target Objects: Selected objects to affect.
 - Object type: Static or Dynamic.
 

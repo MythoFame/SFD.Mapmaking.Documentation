@@ -5,8 +5,6 @@ category: "General.Map.Properties.World Start Commands"
 
 # World Start Commands
 
-*Help category:* `General.Map.Properties.World Start Commands`
-
 You can set the starting life for all players by typing:
 "/setstarthealth", "/setstartlife", "/starthealth" or "/startlife" followed by a value between 1 and 100.
 
@@ -17,9 +15,9 @@ You can set start items for all players by typing:
 "/STARTITEMS", "/SETSTARTITEMS" or "/SETSTARTUPITEMS" followed by the ID or Names of the items.
 
 "/INFINITE_ENERGY" followed by "1" or "0" to set infinite energy on or off.
-        
+
 "/INFINITE_AMMO" followed by "1" or "0" to set infinite ammo on or off.
-        
+
 "/INFINITE_LIFE" or "/INFINITE_HEALTH" followed by "1" or "0" to set infinite health on or off.
 
 "/SETTIME" followed by the time modifier ranging between 0.1 and 2.0.

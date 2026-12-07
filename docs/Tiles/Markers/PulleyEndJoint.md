@@ -5,8 +5,6 @@ category: "Tiles.Markers.PulleyEndJoint"
 
 # PulleyEndJoint
 
-*Help category:* `Tiles.Markers.PulleyEndJoint`
-
 PulleyEndJoint is used together with a PulleyJoint:
 
 - Target Object Joint: Object that should hang from this PulleyEndJoint.

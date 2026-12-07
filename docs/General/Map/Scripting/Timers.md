@@ -5,8 +5,6 @@ category: "General.Map.Scripting.Timers"
 
 # Scripting Timers
 
-*Help category:* `General.Map.Scripting.Timers`
-
 If you want to run some code after a specific amount of time has passed you can do it with the UpdateCallback event with a fire-and-forget style of code:
 See Events.UpdateCallback detailed description in the Script API documentation for more details.
 

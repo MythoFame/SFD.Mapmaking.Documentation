@@ -5,13 +5,12 @@ category: "Tiles.Markers.RevoluteJoint"
 
 # RevoluteJoint
 
-*Help category:* `Tiles.Markers.RevoluteJoint`
-
 RevoluteJoint:
 
 This joint creates a rotation axis between two objects and the option to define limits and/or define a motor attach to it.
 
 Properties:
+
 - Target Object: First object to spin around the revolute joint.
 - Target Object B: [Optional] Second object to spin around the revolute joint. Can be left blank.
 - Enable Limit: If set to true the rotation will be limited by the upper/lower limits.

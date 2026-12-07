@@ -5,11 +5,10 @@ category: "Tiles.Markers.ConveyorBeltValueTrigger"
 
 # ConveyorBeltValueTrigger
 
-*Help category:* `Tiles.Markers.ConveyorBeltValueTrigger`
-
 ConveyorBeltValueTrigger can change values on ConveyorBelt00A, ConveyorBelt00B, ConveyorBelt00C when activated:
 
-Properties: 
+Properties:
+
 - ConveyorBelt Targets: ConveyorBelts to be updated when this trigger is activated.
 
 ![ConveyorBeltValueTrigger2X](../../assets/images/ConveyorBeltValueTrigger2X.png)

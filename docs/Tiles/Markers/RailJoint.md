@@ -5,11 +5,10 @@ category: "Tiles.Markers.RailJoint"
 
 # RailJoint
 
-*Help category:* `Tiles.Markers.RailJoint`
-
 RailJoint is used to define a rail objects can slide along.
 
 Properties:
+
 - Target Object Joint: The end point of the rail.
 - Enable Limit: If set to false the rail will be infinite. If set to true the rail will be limited from the RailJoint to the TargetObjectJoint.
 

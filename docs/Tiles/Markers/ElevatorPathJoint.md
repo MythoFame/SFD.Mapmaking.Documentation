@@ -5,11 +5,10 @@ category: "Tiles.Markers.ElevatorPathJoint"
 
 # ElevatorPathJoint
 
-*Help category:* `Tiles.Markers.ElevatorPathJoint`
-
 ElevatorPathJoint is used with others to form an evelator path:
 
 Properties:
+
 - Next Elevator Path Joint: Next elevator path joint in the path.
 - Delay (ms): Delay in milliseconds any elevator attachment joint should wait.
 - Line Visual: Graphical line style to the next elevator path joint.

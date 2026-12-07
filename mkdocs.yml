@@ -5,7 +5,7 @@ repo_name: GitHub
 docs_dir: docs
 
 theme:
-  name: mkdocs
+  name: readthedocs
 
 markdown_extensions:
   - admonition
@@ -14,3 +14,110 @@ markdown_extensions:
   - tables
   - toc:
       permalink: true
+
+nav:
+  - Home: index.md
+  - "General":
+    - "Controls": General/Controls.md
+    - "Map":
+      - General/Map.md
+      - "Layers": General/Map/Layers.md
+      - "Placing Tiles": General/Map/PlacingTiles.md
+      - "Map Properties":
+        - General/Map/Properties.md
+        - "World Start Commands": General/Map/Properties/World-Start-Commands.md
+      - "Map Types": General/Map/MapTypes.md
+      - "Scripting":
+        - General/Map/Scripting.md
+        - "Scripting Events": General/Map/Scripting/Events.md
+        - "Scripting Timers": General/Map/Scripting/Timers.md
+        - "Debugging": General/Map/Scripting/Debugging.md
+      - "Path Grid":
+        - General/Map/PathGrid.md
+        - "PathNode": General/Map/PathGrid/PathNode.md
+        - "PathNodeConnection": General/Map/PathGrid/PathNodeConnection.md
+        - "PathZone": General/Map/PathGrid/PathZone.md
+      - "Map Thumbnail": General/Map/Thumbnail.md
+      - "Limits (and bugs)": General/Map/Limits.md
+  - "Tiles":
+    - Tiles.md
+    - "Coloring": Tiles/Coloring.md
+    - "Far Background Tiles": Tiles/FarBackgroundTiles.md
+    - "Background Tiles": Tiles/BackgroundTiles.md
+    - "Solid Tiles":
+      - Tiles/SolidTiles.md
+      - "Portals": Tiles/SolidTiles/Portals.md
+    - "Triggers":
+      - Tiles/Triggers.md
+      - "AlternatingTrigger": Tiles/Triggers/AlternatingTrigger.md
+      - "MusicTrigger": Tiles/Triggers/MusicTrigger.md
+      - "AreaTrigger": Tiles/Triggers/AreaTrigger.md
+      - "ActivateTrigger": Tiles/Triggers/ActivateTrigger.md
+      - "CameraAreaTrigger": Tiles/Triggers/CameraAreaTrigger.md
+      - "Buttons (ButtonTrigger)": Tiles/Triggers/Button00.md
+      - "EditorTestButton00 (ButtonTrigger)": Tiles/Triggers/EditorTestButton00.md
+      - "ChangeBodyTypeTrigger": Tiles/Triggers/ChangeBodyTypeTrigger.md
+      - "CheckAliveTrigger": Tiles/Triggers/CheckAliveTrigger.md
+      - "DialogueTrigger": Tiles/Triggers/DialogueTrigger.md
+      - "PlayerCommandTrigger": Tiles/Triggers/PlayerCommandTrigger.md
+      - "PlayerCommandClearTrigger": Tiles/Triggers/PlayerCommandClearTrigger.md
+      - "DestroyTrigger": Tiles/Triggers/DestroyTrigger.md
+      - "PlayerSpawnTrigger":
+        - Tiles/Triggers/PlayerSpawnTrigger.md
+        - "PlayerProfileInfo": Tiles/Triggers/PlayerSpawnTrigger/PlayerProfileInfo.md
+      - "DoOnceTrigger": Tiles/Triggers/DoOnceTrigger.md
+      - "DisableTrigger": Tiles/Triggers/DisableTrigger.md
+      - "EnableTrigger": Tiles/Triggers/EnableTrigger.md
+      - "ExplosionTrigger": Tiles/Triggers/ExplosionTrigger.md
+      - "Lever00 (ButtonTrigger)": Tiles/Triggers/Lever00.md
+      - "OnDestroyedTrigger": Tiles/Triggers/OnDestroyedTrigger.md
+      - "OnPlayerDeathTrigger": Tiles/Triggers/OnPlayerDeathTrigger.md
+      - "OnUpdateTrigger": Tiles/Triggers/OnUpdateTrigger.md
+      - "PopupMessageTrigger": Tiles/Triggers/PopupMessageTrigger.md
+      - "RandomTrigger": Tiles/Triggers/RandomTrigger.md
+      - "RemoveAreaTrigger": Tiles/Triggers/RemoveAreaTrigger.md
+      - "ScriptTrigger": Tiles/Triggers/ScriptTrigger.md
+      - "SetFrameTrigger": Tiles/Triggers/SetFrameTrigger.md
+      - "SetStickyFeetTrigger": Tiles/Triggers/SetStickyFeetTrigger.md
+      - "StartupTrigger": Tiles/Triggers/StartupTrigger.md
+      - "SpawnFireCircleTrigger": Tiles/Triggers/SpawnFireCircleTrigger.md
+      - "SpawnFireNodeTrigger": Tiles/Triggers/SpawnFireNodeTrigger.md
+      - "SpawnItemTrigger": Tiles/Triggers/SpawnItemTrigger.md
+      - "SpawnObjectTrigger": Tiles/Triggers/SpawnObjectTrigger.md
+      - "TimerTrigger": Tiles/Triggers/TimerTrigger.md
+    - "Markers and Joints":
+      - Tiles/Markers.md
+      - "AlterCollisionTile": Tiles/Markers/AlterCollisionTile.md
+      - "ConvertTileType": Tiles/Markers/ConvertTileType.md
+      - "ConveyorBeltValueTrigger": Tiles/Markers/ConveyorBeltValueTrigger.md
+      - "DestroyTargets": Tiles/Markers/DestroyTargets.md
+      - "DistanceJoint": Tiles/Markers/DistanceJoint.md
+      - "EditorText": Tiles/Markers/EditorText.md
+      - "BgText": Tiles/Markers/BgText.md
+      - "Text": Tiles/Markers/Text.md
+      - "ElevatorAttachmentJoint": Tiles/Markers/ElevatorAttachmentJoint.md
+      - "ElevatorAttachmentJointValueTrigger": Tiles/Markers/ElevatorAttachmentJointValueTrigger.md
+      - "ElevatorPathJoint": Tiles/Markers/ElevatorPathJoint.md
+      - "GibZone": Tiles/Markers/GibZone.md
+      - "GroupMarker": Tiles/Markers/GroupMarker.md
+      - "TargetObjectJoint": Tiles/Markers/TargetObjectJoint.md
+      - "PullJoint": Tiles/Markers/PullJoint.md
+      - "PulleyJoint": Tiles/Markers/PulleyJoint.md
+      - "PulleyEndJoint": Tiles/Markers/PulleyEndJoint.md
+      - "RailJoint": Tiles/Markers/RailJoint.md
+      - "RailAttachmentJoint": Tiles/Markers/RailAttachmentJoint.md
+      - "RailAttachmentJointValueTrigger": Tiles/Markers/RailAttachmentJointValueTrigger.md
+      - "RevoluteJoint": Tiles/Markers/RevoluteJoint.md
+      - "RevoluteJointValueTrigger": Tiles/Markers/RevoluteJointValueTrigger.md
+      - "SoundArea": Tiles/Markers/SoundArea.md
+      - "SpawnPlayer": Tiles/Markers/SpawnPlayer.md
+      - "SpawnWeapon": Tiles/Markers/SpawnWeapon.md
+      - "SpawnWeaponArea": Tiles/Markers/SpawnWeaponArea.md
+      - "SpawnWeaponAreaCeiling": Tiles/Markers/SpawnWeaponAreaCeiling.md
+      - "SpawnUnknown": Tiles/Markers/SpawnUnknown.md
+      - "SpawnTarget": Tiles/Markers/SpawnTarget.md
+      - "WeldJoint": Tiles/Markers/WeldJoint.md
+    - "Foreground Tiles": Tiles/ForegroundTiles.md
+    - "Other Tiles":
+      - Tiles/MiscTiles.md
+      - "Supply Crate": Tiles/MiscTiles/SupplyCrate00.md

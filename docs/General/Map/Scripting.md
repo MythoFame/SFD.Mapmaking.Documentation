@@ -5,23 +5,21 @@ category: "General.Map.Scripting"
 
 # Scripting
 
-*Help category:* `General.Map.Scripting`
-
 Scripting:
 
 OBS: Scripting is targeted for users who knows a bit of C#. If you don't know anything about programming or C# you can find many great tutorials for beginners on the internet and start writing your first lines of code quickly.
 
-Scripting allows you to control the map in different ways by writing your own code. 
+Scripting allows you to control the map in different ways by writing your own code.
 You can open the script window by pressing the Script-tab in the upper right corner of the map editor.
 
 ![ScriptButtonLocation.png](../../assets/images/ScriptButtonLocation.png)
 
 ![ScriptEditor.png](../../assets/images/ScriptEditor.png)
 
-Pressing the help button in the Script Editor will open up the Superfighters Deluxe Script API. Here you can navigate the available API for SFD. 
+Pressing the help button in the Script Editor will open up the Superfighters Deluxe Script API. Here you can navigate the available API for SFD.
 By default a page to "GameScriptInterface Class Reference" will be opened. It's in this class all your code in the Script Editor will be compiled into. Here you can see you have access to one property called "Game" which gives you access to the SFD Script API and all its methods and properties.
 
-The game will be able to call methods in your script through different triggers. Each trigger implements a method to run when a certain condition is fulfilled for the trigger. 
+The game will be able to call methods in your script through different triggers. Each trigger implements a method to run when a certain condition is fulfilled for the trigger.
 The most basic trigger is the StartupTrigger that calls a method of your choice when the map starts. If you tell a StartupTrigger to run Script Method "MyCustomMethod" you must have the following public method implemented in your script:
 public void MyCustomMethod(TriggerArgs args) { /* Method body here */ }
 If any trigger calls a method that's not in the script the script for the map will stop with a warning but the game will continue.
@@ -32,6 +30,7 @@ All methods called by triggers in your code must have the following signature:
 public void MyMethod(TriggerArgs args) { /* Method body here */ }
 
 TriggerArgs args
+
 - args.Caller is the calling trigger (of type BaseObject). Cast it as required.
 - args.Sender is the object that activated the trigger (of type BaseObject). Cast it as required. Can be null.
 - args.Handled is a flag indicating if user has handled the event completely and if any chained events should be stopped.

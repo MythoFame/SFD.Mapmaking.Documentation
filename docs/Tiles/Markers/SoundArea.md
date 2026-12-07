@@ -5,13 +5,12 @@ category: "Tiles.Markers.SoundArea"
 
 # SoundArea
 
-*Help category:* `Tiles.Markers.SoundArea`
-
 SoundArea:
 
 Properties:
+
 - Ambient Sound: Sound to play in the area.
-- Volume Intensity: The intensity of the volume. 
+- Volume Intensity: The intensity of the volume.
 - Fade In Distance: Border distance it takes before reaching full volume intensity.
 - Fade In Time: Time it takes before reaching full volume intensity.
 - Follow Object: Object that the sound area should attach to. Useful to elevators.

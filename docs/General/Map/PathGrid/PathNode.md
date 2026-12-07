@@ -5,13 +5,12 @@ category: "General.Map.PathGrid.PathNode"
 
 # PathNode
 
-*Help category:* `General.Map.PathGrid.PathNode`
-
 PathNode:
 
 The path node together with path node connections are the primary building blocks to create a path grid. The path node can be of several different types telling bots how it can navigate at a certain path node.
 
 Parameters:
+
 - Node Enabled: If this path node is enabled.
 - Node Type: Type of node telling bots how the navigation works at the specific node.
 - Follow Object: Point to an object that the path node will attach to and follow.

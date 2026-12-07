@@ -5,8 +5,6 @@ category: "Tiles.Markers.SpawnWeaponArea"
 
 # SpawnWeaponArea
 
-*Help category:* `Tiles.Markers.SpawnWeaponArea`
-
 SpawnWeaponArea marker:
 
 Specifies a target area where supply crates (SupplyCrate00) can spawn. The supply crates will spawn as high up as possible under the nearest static tile that the supply crate can collide with while still being able to land in the SpawnWeaponArea (but not outside the border area of your map).

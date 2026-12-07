@@ -5,10 +5,8 @@ category: "General.Map.PlacingTiles"
 
 # Placing Tiles
 
-*Help category:* `General.Map.PlacingTiles`
-
 Placing Tiles:
-        
+
 - You place a tile by dragging it into the world from the list on the right.
 - You can also search for tiles using the searchbox above the list.
 - You can also copy selected tiles from another opened map (Ctrl + C) and paste it into your own map (Ctrl + V). Use (Ctrl + Shift + V) to paste objects in the same coordinates as they were copied from.

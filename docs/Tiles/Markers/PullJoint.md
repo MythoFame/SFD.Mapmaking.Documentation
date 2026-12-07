@@ -5,11 +5,10 @@ category: "Tiles.Markers.PullJoint"
 
 # PullJoint
 
-*Help category:* `Tiles.Markers.PullJoint`
-
 PullJoint is used to pull two objects towards each other:
 
 Properties:
+
 - Target Object: First object to be pulled.
 - Target Object Joint: Connection to second object to be pulled.
 - Force: Constants force to pull with.

@@ -5,11 +5,10 @@ category: "Tiles.Markers.BgText"
 
 # BgText
 
-*Help category:* `Tiles.Markers.BgText`
-
 BgText marker to create and display text in the game.
 
-Properties: 
+Properties:
+
 - Text: Text to be displayed in the game.
 - Color: Color
 - Text Alignment: Text Alignment

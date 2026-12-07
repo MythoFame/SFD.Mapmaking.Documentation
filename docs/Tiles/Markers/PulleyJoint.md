@@ -5,11 +5,10 @@ category: "Tiles.Markers.PulleyJoint"
 
 # PulleyJoint
 
-*Help category:* `Tiles.Markers.PulleyJoint`
-
 PulleyJoint:
 
 Properties:
+
 - Pulley End Joint: Pulley end joint that defines the second hanging object.
 - Target Object Joint: Object that defines the first hanging object.
 - Pulley Ratio: Pull ratio between connected pulley objecs.
