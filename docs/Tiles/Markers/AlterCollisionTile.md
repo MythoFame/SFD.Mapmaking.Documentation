@@ -20,11 +20,11 @@ Properties:
 Note: Altering categoryBits and maskBits should only be used if you really know what you're doing and you have knowledge over the box2D engine and how it's used.
 Note: If this marker is destroyed the properties will reset. Having multiple AlterCollisionTile targeting the same objects is not recommended.
 Here's what might happen if you have two AlterCollisionTiles (A and B) to the same target (Q):
-1: AlterCollisionTile A adds Q and stores old collision values for Q (full collision) and then modifies Q to disable all collisions (no collision).
-2: AlterCollisionTile B adds Q and stores old collision values for Q (which now is "no collision" from step 1) and then modifies Q to disable all collisions (no collision).
-3: Some time passes...
-4: AlterCollisionTile A now removes Q from its targets and restores collision for Q (from current "no collision" to old stored values "full collision").
-5: AlterCollisionTile B now removes Q from its targets and restores collision for Q (from current "full collision" (from step 4) to old stored values "no collision" (from step 2) as Q had that collision when Q was added to B).
+1. AlterCollisionTile A adds Q and stores old collision values for Q (full collision) and then modifies Q to disable all collisions (no collision).
+2. AlterCollisionTile B adds Q and stores old collision values for Q (which now is "no collision" from step 1) and then modifies Q to disable all collisions (no collision).
+3. Some time passes...
+4. AlterCollisionTile A now removes Q from its targets and restores collision for Q (from current "no collision" to old stored values "full collision").
+5. AlterCollisionTile B now removes Q from its targets and restores collision for Q (from current "full collision" (from step 4) to old stored values "no collision" (from step 2) as Q had that collision when Q was added to B).
 You can't chain multiple AlterCollisonTiles. Instead only use 1 AlterCollisionTile on any given object at any given time.
 
 ![AlterCollisionTile2X](../../assets/images/AlterCollisionTile2X.png)

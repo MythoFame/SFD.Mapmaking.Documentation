@@ -21,13 +21,19 @@ By default a page to "GameScriptInterface Class Reference" will be opened. It's 
 
 The game will be able to call methods in your script through different triggers. Each trigger implements a method to run when a certain condition is fulfilled for the trigger.
 The most basic trigger is the StartupTrigger that calls a method of your choice when the map starts. If you tell a StartupTrigger to run Script Method "MyCustomMethod" you must have the following public method implemented in your script:
+
+```csharp
 public void MyCustomMethod(TriggerArgs args) { /* Method body here */ }
+```
 If any trigger calls a method that's not in the script the script for the map will stop with a warning but the game will continue.
 
 ![ScriptEditorStartupExample.png](../../assets/images/ScriptEditorStartupExample.png)
 
 All methods called by triggers in your code must have the following signature:
+
+```csharp
 public void MyMethod(TriggerArgs args) { /* Method body here */ }
+```
 
 TriggerArgs args
 
@@ -43,10 +49,10 @@ If you in your script set args.Handled = true; in a custom method you tell the t
 Triggers is just a simple way to make things happen in your map based on certain input and conditions implemented by the different triggers. You will be able to do a lot more with custom scripts than with triggers alone.
 
 Game functions:
-The game will always call the following method "public void OnStartup() { }" during a map start (or script activates). No triggers required. This is run before triggers that activate on startup (and before OnStartup triggers).
-The game will always call the following method "public void AfterStartup() { }" after a map start (or script activates). No triggers required. This is run after triggers that activate on startup (and after OnStartup triggers).
-The game will always call the following method "public void OnUpdate(float ms) { }" each update. No triggers required.
-The game will always call the following method "public void OnShutdown() { }" before a map restart (or script deactivates). Perform some cleanup here or store some final information to Game.Data if needed.
+The game will always call the following method "public void `OnStartup()` { }" during a map start (or script activates). No triggers required. This is run before triggers that activate on startup (and before OnStartup triggers).
+The game will always call the following method "public void `AfterStartup()` { }" after a map start (or script activates). No triggers required. This is run after triggers that activate on startup (and after OnStartup triggers).
+The game will always call the following method "public void `OnUpdate(float ms)` { }" each update. No triggers required.
+The game will always call the following method "public void `OnShutdown()` { }" before a map restart (or script deactivates). Perform some cleanup here or store some final information to `Game.Data` if needed.
 
 Note: See the official maps for some examples how to use scripting.
 Note: The script window is a plain-text editor and does not provide any visual aid in your code.

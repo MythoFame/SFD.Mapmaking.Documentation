@@ -22,6 +22,6 @@ Useful controls:
 - You can undo actions by pressing Ctrl + Z.
 - You can redo actions undone by pressing Ctrl + Y.
 - You can see debug information by holding Alt Gr.
-- You can hide the selection highlightning by pressing space.
+- You can hide the selection highlighting by pressing space.
 - You can see all objects referencing selected objects by activating CapsLock.
 

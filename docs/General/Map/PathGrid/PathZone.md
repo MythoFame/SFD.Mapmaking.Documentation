@@ -12,7 +12,7 @@ The path zone can block other nodes and connections and dynamically create nodes
 Parameters:
 
 - Follow Object: Point to an object that the path zone will attach to and follow.
-- Remove With Owner: Removes the path zone with with the owner object if it is destroyed or removed.
+- Remove With Owner: Removes the path zone with the owner object if it is destroyed or removed.
 - Disable Path Nodes: When enabled any overlapping path nodes (following another object) will be disabled. Nodes 16 world units below will also be disabled.
 - Dynamic Surface: Will generate dynamic path nodes around the surface of the path zone.
 

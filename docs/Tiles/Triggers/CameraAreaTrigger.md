@@ -23,7 +23,10 @@ Basic Trigger Properties:
 - Trigger Enabled: If the trigger is enabled.
 
 Script Method: "MyMethod"
+
+```csharp
 public void MyMethod(TriggerArgs args) { }
+```
 
 - args.Caller: The calling CameraAreaTrigger of type IObjectTrigger.
 - args.Sender: The activating object of type BaseObject. Can be null.

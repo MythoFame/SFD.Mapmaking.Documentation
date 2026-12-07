@@ -14,7 +14,7 @@ Parameters:
 - Node Enabled: If this path node is enabled.
 - Node Type: Type of node telling bots how the navigation works at the specific node.
 - Follow Object: Point to an object that the path node will attach to and follow.
-- Remove With Owner: Removes the path node with with the owner object if it is destroyed or removed.
+- Remove With Owner: Removes the path node with the owner object if it is destroyed or removed.
 - Choke Point: Used by (ceratin) bots to determine flanking routes when working in the same team.
 - Dynamic Connections: Dynamic connections scan the nearby area after suitable connections to setup. Useful for dynamic objects that can move around after spawning.
 - Elevator Node: If this path node should be considered as an elevator that's going back and forth that bots might have to wait for before being able to navigate.

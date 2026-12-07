@@ -13,7 +13,7 @@ Then you need to start and attach Visual Studio to the Superfighters Deluxe proc
 
 If DEVENV is setup, Visual Studio started and attached to SFD the map editor will generate a full .cs source file each time you test run a map. This file will be opened in Visual Studio. Once the file has been opened you can set breakpoints and inspect your private values as you test your map.
 
-To set breakpoints in any early code (like OnStartup) you can insert System.Diagnostics.Debugger.Break();
+To set breakpoints in any early code (like OnStartup) you can insert `System.Diagnostics.Debugger.Break()`;
 
 A few limitations apply.
 

@@ -16,15 +16,19 @@ Basic Trigger Properties:
 - Script Method: Name of the script method to run when this trigger is activated.
 - Trigger Enabled: If the trigger is enabled.
 
-Script Method TriggerArgs:Script Method: "MyMethod"
+Script Method TriggerArgs:
+Script Method: "MyMethod"
+
+```csharp
 public void MyMethod(TriggerArgs args) { }
+```
 
 - args.Caller: The calling StartupTrigger of type IObjectTrigger.
 - args.Sender: The activating trigger of type IObjectTrigger. Can be null.
 - args.Handled: Flag indicating if code has handled the event completely and if any chained events should be stopped.
 
-Note: The game will always try to call "public void OnStartup()" if it exist during the startup with our without StartupTriggers.
-Note: The game will always try to call "public void AfterStartup()" if it exist after the startup with our without StartupTriggers.
+Note: The game will always try to call `"public void OnStartup()"` if it exists during the startup with or without StartupTriggers.
+Note: The game will always try to call `"public void AfterStartup()"` if it exists after the startup with or without StartupTriggers.
 
 ![StartupTrigger2X](../../assets/images/StartupTrigger2X.png)
 

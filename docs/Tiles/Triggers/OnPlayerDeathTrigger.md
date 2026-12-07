@@ -20,7 +20,10 @@ Basic Trigger Properties:
 - Trigger Enabled: If the trigger is enabled.
 
 Script Method: "MyMethod"
+
+```csharp
 public void MyMethod(TriggerArgs args) { }
+```
 
 - args.Caller: The calling OnPlayerDeathTrigger of type IObjectTrigger.
 - args.Sender: The removed/killed player of type IPlayer or the activating trigger of type IObjectTrigger. Can be null.

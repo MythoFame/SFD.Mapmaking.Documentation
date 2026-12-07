@@ -9,23 +9,23 @@ The thumbnail must be 360x180 or 720x360 in resolution and be of type PNG. You c
 
 You can create your own thumbnail image or use the built in tools to create one in SFD. This is the process we used to create the thumbnails for the official maps:
 
-1: First we changed the test options to disable spawning (F6):
+1. First we changed the test options to disable spawning (F6):
 
 ![thumbnail_options.png](../../assets/images/thumbnail_options.png)
 
-2: Then start your map (F5).
+2. Then start your map (F5).
 
-3: While in the map enable the debug camera and thumbnail view finder (F7).
+3. While in the map enable the debug camera and thumbnail view finder (F7).
 
 ![thumbnail_debug_camera.png](../../assets/images/thumbnail_debug_camera.png)
 
-4: Now you can zoom using the scroll wheel and fine-adjust your zoom by holding shift while scrolling. Move your camera around until you find the thumbnail you want. The white rectangle represent the thumbnail image area.
+4. Now you can zoom using the scroll wheel and fine-adjust your zoom by holding shift while scrolling. Move your camera around until you find the thumbnail you want. The white rectangle represent the thumbnail image area.
 
 ![thumbail_capture_screen.png](../../assets/images/thumbail_capture_screen.png)
 
-5: Then you press PrintScreen.
+5. Then you press PrintScreen.
 
-6: To open the folder for your newly captured thumbnail press Ctrl+PrintScreen.
+6. To open the folder for your newly captured thumbnail press Ctrl+PrintScreen.
 
-7: Go back to edit your map and edit the thumbnail property for your map and select your new thumbnail. Done!
+7. Go back to edit your map and edit the thumbnail property for your map and select your new thumbnail. Done!
 

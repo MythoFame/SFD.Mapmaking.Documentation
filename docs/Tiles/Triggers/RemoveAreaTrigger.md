@@ -18,7 +18,10 @@ Basic Trigger Properties:
 - Trigger Enabled: If the trigger is enabled.
 
 Script Method: "MyMethod"
+
+```csharp
 public void MyMethod(TriggerArgs args) { }
+```
 
 - args.Caller: The calling RandomTrigger of type IObjectTrigger.
 - args.Sender: The activating trigger of type IObjectTrigger. Can be null.

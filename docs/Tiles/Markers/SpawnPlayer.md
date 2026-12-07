@@ -12,8 +12,8 @@ SpawnPlayer markers will be reused if there are more players than SpawnPlayer-ma
 
 Properties:
 
-- Spawn Order: Determines the spawn order for the players. Player 1 will spawn at a random SpawnPlayer marked with Spawn Order 1. Player 2 will spawn at a random SpawmPlayer marked with Spawn Order 2, etc... If no Spawn Order is defined it will default to a random SpawnPlayer in the world.
-- Spawn Team: Initial team the player will have upon spawn in campaing mode. In other modes determines where teams can spawn. Team 1 will spawn at SpawnPlayer marked with Team 1, Team 2 at Team 2, etc...
+- Spawn Order: Determines the spawn order for the players. Player 1 will spawn at a random SpawnPlayer marked with Spawn Order 1. Player 2 will spawn at a random SpawnPlayer marked with Spawn Order 2, etc... If no Spawn Order is defined it will default to a random SpawnPlayer in the world.
+- Spawn Team: Initial team the player will have upon spawn in campaign mode. In other modes determines where teams can spawn. Team 1 will spawn at SpawnPlayer marked with Team 1, Team 2 at Team 2, etc...
 - Profile Info: Profile info to apply to player. Not applicable in versus mode.
 
 ![SpawnPlayer](../../assets/images/SpawnPlayer.png)
